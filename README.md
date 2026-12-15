@@ -41,3 +41,12 @@ Les notes són una lectura comparada pròpia, no una adaptació dels documents d
 ## Estructura multipàgina
 
 Deu pàgines HTML amb navegació pròpia i CSS/JavaScript compartits. La lectura resumida és el mode inicial dels apartats desplegables; el text complet es conserva. La pàgina Connexions pedagògiques ofereix una lectura comparada amb exemples propis explícitament diferenciats dels textos originals. Les referències de l’OCDE mantenen la numeració i els enllaços entre pàgines. Els enllaços antics amb fragments redirigeixen des de la portada amb JavaScript.
+
+## Contrast amb les orientacions de 2026
+
+S’han seleccionat únicament les aportacions relacionades amb l’avaluació: pràctica autònoma, retroacció, coordinació i evidències del procés de recerca. Les connexions i exemples són una lectura comparada, no contingut original de l’OCDE.
+
+- [Reforç dels aprenentatges fonamentals (setembre 2026)](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/7886/Refor%C3%A7_dels_aprenentatges_fonamentals.pdf)
+- [El Treball de Recerca en temps d’IA (octubre 2026)](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8043/TREBALL_DE_RECERCA_IA_DEF.pdf)
+
+Menú d’una sola línia, amb desplaçament horitzontal en pantalles estretes.
