@@ -37,3 +37,7 @@ El tema clar és el predeterminat, independentment del sistema operatiu. Si es t
 - [Avaluar és aprendre (Sanmartí, 2020)](https://educacio.gencat.cat/web/.content/home/departament/publicacions/colleccions/competencies-basiques/eso/avaluar-aprendre.pdf), document original amb llicència CC BY-NC-ND 4.0.
 
 Les notes són una lectura comparada pròpia, no una adaptació dels documents de Sanmartí ni una part de l'informe OCDE.
+
+## Estructura multipàgina
+
+Deu pàgines HTML amb navegació pròpia i CSS/JavaScript compartits. La lectura resumida és el mode inicial dels apartats desplegables; el text complet es conserva. La pàgina Connexions pedagògiques ofereix una lectura comparada amb exemples propis explícitament diferenciats dels textos originals. Les referències de l’OCDE mantenen la numeració i els enllaços entre pàgines. Els enllaços antics amb fragments redirigeixen des de la portada amb JavaScript.
