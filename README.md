@@ -26,3 +26,7 @@ HTML semàntic, navegació amb teclat, enllaç de salt al contingut, tema clar i
 - Icona Clipboard Check: [Lucide](https://lucide.dev/icons/clipboard-check), [ISC](https://lucide.dev/license).
 
 Terminologia: s'han seguit els criteris del TERMCAT, en particular avaluació sumatòria i retroacció. Les expressions de l'original miratge de fals domini, delegació cognitiva i delegació relacional es presenten amb l'equivalent anglès, sense atribuir-ne la normalització al TERMCAT. Elaborat amb assistència d'IA generativa.
+
+## Lectura i tema
+
+El tema clar és el predeterminat, independentment del sistema operatiu. Si es tria el tema fosc, la preferència es desa localment al navegador. El mode de lectura permet desplegar o plegar els desenvolupaments sense eliminar el text ni les citacions. Els resums visuals sintetitzen el contingut de l’informe i no introdueixen orientacions noves.
