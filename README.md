@@ -5,7 +5,7 @@ Versió web en català de l'informe de l'OCDE *Assessing students in an age of A
 - [Web](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/)
 - [Document original](https://doi.org/10.1787/880142bc-en)
 
-El web presenta el contingut de l'informe sobre educació superior i les seves 50 referències bibliogràfiques. Alguns elements s'han reorganitzat per facilitar la consulta. Les notes de contrast amb Neus Sanmartí (2010 i 2020) es distingeixen del contingut de l'OCDE. No és una traducció oficial.
+El web presenta el contingut de l'informe sobre educació superior i les seves 50 referències bibliogràfiques. Alguns elements s'han reorganitzat per facilitar la consulta. Les connexions amb els documents del Departament de 2010, 2020 i 2026 es distingeixen del contingut de l'OCDE. No és una traducció oficial.
 
 In the event of any discrepancy between the original work and the translation, only the text of original work should be considered valid.
 
@@ -44,7 +44,7 @@ Deu pàgines HTML amb navegació pròpia i CSS/JavaScript compartits. La lectura
 
 ## Contrast amb les orientacions de 2026
 
-S’han seleccionat únicament les aportacions relacionades amb l’avaluació: pràctica autònoma, retroacció, coordinació i evidències del procés de recerca. Les connexions i exemples són una lectura comparada, no contingut original de l’OCDE.
+Els apartats de contrast relacionen la pràctica autònoma i la retroacció amb l'avaluació. També aborden la coordinació docent i el seguiment del Treball de Recerca. Els exemples són propostes pròpies de la guia.
 
 - [Reforç dels aprenentatges fonamentals (setembre 2026)](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/7886/Refor%C3%A7_dels_aprenentatges_fonamentals.pdf)
 - [El Treball de Recerca en temps d’IA (octubre 2026)](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8043/TREBALL_DE_RECERCA_IA_DEF.pdf)
