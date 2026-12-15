@@ -5,7 +5,7 @@ Versió web en català de l'informe de l'OCDE *Assessing students in an age of A
 - [Web](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/)
 - [Document original](https://doi.org/10.1787/880142bc-en)
 
-El web presenta el contingut de l'informe sobre educació superior i les seves 50 referències bibliogràfiques. Alguns elements s'han reorganitzat per facilitar la consulta. No s'hi afegeixen continguts didàctics externs i no és una traducció oficial.
+El web presenta el contingut de l'informe sobre educació superior i les seves 50 referències bibliogràfiques. Alguns elements s'han reorganitzat per facilitar la consulta. Les notes de contrast amb Neus Sanmartí (2010 i 2020) es distingeixen del contingut de l'OCDE. No és una traducció oficial.
 
 In the event of any discrepancy between the original work and the translation, only the text of original work should be considered valid.
 
@@ -25,8 +25,15 @@ HTML semàntic, navegació amb teclat, enllaç de salt al contingut, tema clar i
 - Contingut adaptat: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ca).
 - Icona Clipboard Check: [Lucide](https://lucide.dev/icons/clipboard-check), [ISC](https://lucide.dev/license).
 
-Terminologia: s'han seguit els criteris del TERMCAT, en particular avaluació sumatòria i retroacció. Les expressions de l'original miratge de fals domini, delegació cognitiva i delegació relacional es presenten amb l'equivalent anglès, sense atribuir-ne la normalització al TERMCAT. Elaborat amb assistència d'IA generativa.
+Terminologia: s'han seguit els criteris del TERMCAT, amb l'ajust d'avaluació qualificadora per a summative assessment, d'acord amb la terminologia de Neus Sanmartí, i la correspondència entre retroacció i retroalimentació. Les expressions de l'original miratge de fals domini, delegació cognitiva i delegació relacional es presenten amb l'equivalent anglès, sense atribuir-ne la normalització al TERMCAT. Elaborat amb assistència d'IA generativa.
 
 ## Lectura i tema
 
 El tema clar és el predeterminat, independentment del sistema operatiu. Si es tria el tema fosc, la preferència es desa localment al navegador. El mode de lectura permet desplegar o plegar els desenvolupaments sense eliminar el text ni les citacions. Els resums visuals sintetitzen el contingut de l’informe i no introdueixen orientacions noves.
+
+## Fonts de contrast terminològic i pedagògic
+
+- [Avaluar per aprendre (Sanmartí, 2010)](https://xtec.gencat.cat/web/.content/alfresco/d/d/workspace/SpacesStore/0024/fc53024f-626e-423b-877a-932148c56075/avaluar_per_aprendre.pdf).
+- [Avaluar és aprendre (Sanmartí, 2020)](https://educacio.gencat.cat/web/.content/home/departament/publicacions/colleccions/competencies-basiques/eso/avaluar-aprendre.pdf), document original amb llicència CC BY-NC-ND 4.0.
+
+Les notes són una lectura comparada pròpia, no una adaptació dels documents de Sanmartí ni una part de l'informe OCDE.
