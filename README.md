@@ -5,7 +5,7 @@ Versió web en català de l'informe de l'OCDE *Assessing students in an age of A
 - [Web](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/)
 - [Document original](https://doi.org/10.1787/880142bc-en)
 
-El recurs conserva l'estructura, els arguments, els matisos, les dades, els exemples i les 50 referències bibliogràfiques del document. L'àmbit és l'educació superior. La presentació web reorganitza alguns elements per facilitar-ne la navegació i lectura, sense afegir casos, orientacions externes ni eines didàctiques. No és una traducció oficial.
+El web presenta el contingut de l'informe sobre educació superior i les seves 50 referències bibliogràfiques. Alguns elements s'han reorganitzat per facilitar la consulta. No s'hi afegeixen continguts didàctics externs i no és una traducció oficial.
 
 In the event of any discrepancy between the original work and the translation, only the text of original work should be considered valid.
 
