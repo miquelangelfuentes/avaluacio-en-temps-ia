@@ -68,3 +68,25 @@ Font: PDF original de l'OCDE (880142bc-en.pdf), p. 2–5, consultat a la còpia 
 | Regne Unit, casos | Augment entre 2022/23 i 2024/25, amb lleu descens global | Coincideixen. |
 
 S'han aplicat 23 ajustos textuals (14 a reptes.html i 9 a control.html). Les xifres no s'han modificat. Els requadres de lectura comparada es mantenen diferenciats del text de l'OCDE. Aquest contrast acredita la correspondència amb el PDF, no una verificació independent de les estadístiques originals. Les limitacions dels lots 3–5 i les proves visuals pendents continuen vigents.
+
+
+## Lot 8. Set consideracions per redissenyar l'avaluació
+
+Data: 16 de desembre de 2026. HEAD inicial: `7358a303e888b44259f5f79d14a712fdf956c525`.
+
+Font: PDF original de l'OCDE (880142bc-en.pdf), p. 5–8, recuperat de la còpia aportada. Abast: des de «What could educators consider in assessment redesign?» fins al paràgraf sobre les funcions del professorat al començament de la p. 8. Les consideracions institucionals següents corresponen al lot 9.
+
+| Unitat original | Resultat del contrast |
+| --- | --- |
+| Introducció, p. 5 | Fidel: la necessitat de redisseny és anterior a la generalització de la IA; els formats no s'han d'abandonar necessàriament; es preserven els riscos per a la credibilitat de les titulacions i la necessitat de suport institucional. D01 amplia la síntesi perquè inclogui l'organització de l'avaluació. |
+| a) Objectius i resultats, p. 5 | D02 recupera el verb considerar i el sentit de les capacitats exercides amb IA. Es mantenen les decisions sobre aprenentatges, ensenyament, tasques, condicions, ajuda permesa o esperada, finalitat de l'ús de la IA i viabilitat d'avaluar els resultats (30–32, 2 i 6). |
+| b) Formats i condicions, p. 6 | D03–D06 recuperen el contrast entre buscar una activitat perfecta i combinar activitats; la documentació com a possible successió de productes; la vulnerabilitat de les avaluacions autèntiques sense equiparar-ne el grau de risc; i el caràcter orientatiu de l'avaluació multimodal. Es mantenen interaccions en directe, avaluacions dialògiques i quatre tipus d'evidències (33–37, 23 i 22). |
+| Exemple de l'informe, p. 6 | Fidel: treball de camp o experiment, habilitats i decisions pràctiques, documentació tècnica autònoma, informe amb IA i presentació en grup amb resposta individual sobre el raonament. Es manté identificat com a exemple de l'informe. |
+| c) Coordinació i col·laboració, p. 6 | D07–D10 recuperen l'avaluació en el conjunt del programa, el caràcter més sòlid de les activitats, els antecedents de l'enfocament, el caràcter potencial d'una resposta assumible i el judici acadèmic col·lectiu. Es conserva el lideratge del professorat i el context disciplinari i institucional (38–41). |
+| d) Nombre, finalitats i condicions, p. 6–7 | D11–D13 precisen la síntesi, la càrrega excessiva de treball derivada de l'avaluació, les activitats de superació obligatòria i el contrast amb proves puntuals de conseqüències decisives. Es manté la possibilitat de fer més activitats formatives sense nota i menys activitats qualificadores en el conjunt del programa. La càrrega docent pot esdevenir més assumible, no necessàriament reduir-se (6 i 39). |
+| e) Ús responsable, p. 7 | D14 recupera el context de l'ensenyament, a més de l'avaluació no regulada, i les decisions saludables sobre l'ús de les eines i funcionalitats. Es mantenen la participació de l'alumnat, l'AIAS, el menú d'usos, els semàfors, el límit de la seguretat de l'avaluació i l'exemple del professorat (31, 12, 42–44 i 32). |
+| f) Normes, p. 7 | D15–D17 fan explícit l'àmbit de l'avaluació i el compliment efectiu de les normes, i distingeixen les normes de les evidències sobre infraccions. Es mantenen claredat, coherència, proporcionalitat, accés desigual, canvis estructurals, formació en integritat i mecanismes per fer complir les normes (35, 1, 24, 45, 31, 32, 46 i 47). |
+| g) Responsabilitat humana, p. 7–8 | D18–D20 recuperen l'advertiment dels experts contra la delegació de decisions finals, l'atorgament de titulacions, la revisió efectiva de les evidències en comptes de la simple aprovació d'una recomanació automatitzada, i la preocupació pels efectes sobre les funcions del professorat. Es mantenen els usos de suport, l'accessibilitat, la menció de límits regulatoris, els riscos per a la relació educativa, la motivació, les dades i els biaixos, i la informació a l'alumnat (30, 10, 48, 6, 49 i 50). |
+| Requadres complementaris | Es mantenen diferenciats mitjançant les etiquetes de lectura comparada, contrast, convergència o relació interpretativa. En aquest lot no es revalida individualment cadascuna de les paràfrasis de Sanmartí ni dels documents del Departament. |
+
+S'han aplicat 20 ajustos textuals a redisseny.html. No s'han alterat l'ordre de les set consideracions, les citacions, els identificadors, els enllaços ni els exemples de l'original. La revisió comprova fidelitat semàntica respecte del PDF, no validesa empírica independent de les fonts citades ni la interpretació jurídica del Reglament d'IA. Les proves visuals continuen pendents.

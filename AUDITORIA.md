@@ -47,10 +47,11 @@ Les comprovacions estructurals corresponen al codi font. No constitueixen una ce
 | 5. Incidències d'enllaços | Executat amb limitacions | [INCIDENCIES-ENLLACOS.md](INCIDENCIES-ENLLACOS.md): dues destinacions actualitzades i incidències residuals documentades. |
 | 6. Missatges clau i fonaments | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): contrast amb el PDF original, p. 1–2; 14 ajustos. |
 | 7. Reptes i límits del control | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): p. 2–5; 23 ajustos i contrast de les xifres del requadre 1. |
-| 8–9. Fidelitat a l'OCDE | Pendents | Redisseny i consideracions institucionals. |
+| 8. Redisseny de l'avaluació | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): p. 5–8; 20 ajustos i contrast de les set consideracions. |
+| 9. Consideracions institucionals | Pendent | Contrast i revisió transversal de fidelitat. |
 | 10–12. Navegador, accessibilitat i tancament | Pendents | Proves funcionals i correccions. |
 
-Progrés del pla: 7/12 lots executats (58,3 %); no és un percentatge de verificacions resoltes.
+Progrés del pla: 8/12 lots executats (66,7 %); no és un percentatge de verificacions resoltes.
 
 ### Lot 2. Aplicació terminològica
 
@@ -75,3 +76,7 @@ Punt de partida: `d4ee8de68f25d19e1c15feca3de66dedac553b34`. Contrast dels quatr
 ### Lot 7. Fidelitat dels reptes i els límits del control
 
 Punt de partida: `ec0aea43308f279f6afb2ce8dfaabf2808655580`. Contrast amb les p. 2–5 del PDF original. S'han aplicat 23 ajustos textuals per recuperar el grau de certesa, l'abast de les afirmacions sobre el control i els matisos de les dades autodeclarades. Les xifres del requadre 1 coincideixen amb l'original i es mantenen. Vegeu [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md). No s'han modificat els enllaços ni els identificadors. Resta pendent la verificació empírica independent de les dades i la inspecció visual.
+
+### Lot 8. Fidelitat de les set consideracions per redissenyar l'avaluació
+
+Punt de partida: `7358a303e888b44259f5f79d14a712fdf956c525`. Contrast amb les p. 5–8 del PDF original. S'han aplicat 20 ajustos textuals a redisseny.html, preservant els matisos de les recomanacions, el judici acadèmic col·lectiu, les condicions d'avaluació i la revisió humana efectiva de les evidències. Es mantenen les set consideracions, l'exemple de l'original i els requadres complementaris. Vegeu [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md). No s'han modificat els identificadors ni els enllaços. El contrast institucional i les proves visuals continuen pendents.
