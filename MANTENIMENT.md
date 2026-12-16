@@ -46,7 +46,7 @@ Obriu [http://localhost:8000](http://localhost:8000) al navegador. Per publicar,
 - Verificar que totes les pàgines es carreguen i que els enllaços interns apunten a identificadors existents i únics.
 - Comprovar que es conserven les 50 entrades de l'OCDE, les citacions i l'atribució de les fonts complementàries. Si s'afegeixen referències, actualitzar el README quan calgui.
 - Comprovar la graella d'Austin: cinc columnes i set files de contingut, amb tots els camps visibles en format vertical quan l'amplada és insuficient.
-- Provar la descàrrega PNG de la graella: comprovar el text de les cinc columnes, les set files, l'atribució, les dimensions i la llegibilitat de la imatge generada. L'amplada és de 4.800 píxels; l'alçada s'ajusta al contingut i pot variar amb la tipografia del navegador.
+- Provar la descàrrega PNG de la graella: comprovar el text de les cinc columnes, les set files, l'atribució, les dimensions i la llegibilitat de la imatge generada. L'enllaç de descàrrega ha de ser visible i el peu de la infografia ha d'incloure l'atribució i la font original, sense l'adreça del web de la guia. L'amplada és de 4.800 píxels; l'alçada s'ajusta al contingut i pot variar amb la tipografia del navegador.
 - Inspeccionar la visualització en ordinador, tauleta i mòbil, amb tema clar i fosc. Revisar la navegació amb teclat, el focus, l'índex local, els desplegables, la cerca de referències i la impressió.
 - Comprovar els enllaços externs nous o modificats i registrar les fonts d'accés restringit o que no s'hagin pogut verificar.
 - Publicar els canvis en un commit i comprovar la branca i el web desplegat. Diferenciar les proves sobre el codi de les proves en navegador.

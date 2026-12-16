@@ -53,7 +53,7 @@
       [[r.title,'title'],[r.category,'category',9]],[[r.question,'question']],[[r.framework,'framework'],...r.authors.map(a=>[a,'authors',7])],[[r.practice,'normal']],r.limits.map((a,i)=>[a,'normal',i?10:0])
     ].map((parts,i)=>layout(parts,widths[i])));
     const heights=layouts.map(cells=>Math.max(...cells.map(c=>c.height))+2*PAD);
-    const top=190, footer=118, H=Math.ceil(top+hHead+heights.reduce((a,b)=>a+b,0)+footer);
+    const top=190, footer=90, H=Math.ceil(top+hHead+heights.reduce((a,b)=>a+b,0)+footer);
     canvas.width=W*SCALE;canvas.height=H*SCALE;ctx.scale(SCALE,SCALE);
     const rect=(x,y,w,h,fill)=>{ctx.fillStyle=fill;ctx.fillRect(x,y,w,h);};
     function text(str,x,y,size,weight,color,italic=false){ctx.font=font(size,weight,italic);ctx.fillStyle=color;ctx.textBaseline='top';ctx.fillText(str,x,y);}
@@ -68,19 +68,35 @@
     let x=M;for(let i=0;i<widths.length-1;i++){x+=widths[i];stroke(x,top+hHead,x,y);stroke(x,top,x,top+hHead,'#41646b');}stroke(M,top+hHead,M,y);stroke(W-M,top+hHead,W-M,y);
     text('Adaptació al català de la graella de Tina Austin (UCLA, 2026). La graella original es pot compartir amb atribució.',M,y+24,19,400,colors.muted);
     text('Font: tinaaustin.substack.com/p/why-just-redesign-your-assessments',M,y+52,18,400,colors.muted);
-    text('miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html',M,y+79,18,650,colors.primary);
     return canvas;
   }
-  button.addEventListener('click',async()=>{
-    button.disabled=true; if(status)status.textContent='Preparant el PNG…';
+  let url;
+  async function prepareDownload() {
+    if(status) status.textContent='Preparant el fitxer PNG…';
     try {
-      if(document.fonts?.ready)await document.fonts.ready;
+      if(document.fonts?.ready) await document.fonts.ready;
       const canvas=render(readTable());
       const blob=await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(new Error('No s’ha pogut exportar el PNG.')),'image/png'));
-      const url=URL.createObjectURL(blob), a=document.createElement('a');a.href=url;a.download='set-enfocaments-avaluacio-ia.png';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
-      if(status)status.textContent='PNG preparat ('+canvas.width+' × '+canvas.height+' px).';
-    } catch(error){if(status)status.textContent='No s’ha pogut generar la imatge. Torneu-ho a provar.';console.error(error);}
-    finally{button.disabled=false;}
+      if(url) URL.revokeObjectURL(url);
+      url=URL.createObjectURL(blob);
+      button.href=url;
+      button.removeAttribute('aria-disabled');
+      if(status) status.textContent='PNG · '+canvas.width+' × '+canvas.height+' píxels';
+    } catch(error) {
+      if(status) status.textContent='No s’ha pogut preparar el PNG. Torneu a prémer l’enllaç.';
+      console.error(error);
+    }
+  }
+  let pending;
+  function prepareOnce(){if(!pending)pending=prepareDownload().finally(()=>{pending=null});return pending;}
+  button.addEventListener('click',async event=>{
+    if(url) return;
+    event.preventDefault();
+    await prepareOnce();
+    if(url) button.click();
   });
-  button.hidden=false;
+  button.addEventListener('keydown',event=>{
+    if(!url&&(event.key==='Enter'||event.key===' ')){event.preventDefault();button.click();}
+  });
+  prepareOnce();
 })();
