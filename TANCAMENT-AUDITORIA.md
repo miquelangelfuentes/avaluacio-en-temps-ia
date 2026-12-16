@@ -34,7 +34,7 @@ Es permet la contracció dels encapçalaments dins dels contenidors flexibles, e
 
 ## Desplegament públic
 
-A la primera execució, abans de les darreres correccions CSS, les onze pàgines i els quatre recursos públics (style.css, app.js, infografia.js i favicon.svg) han retornat HTTP 200 i coincidència exacta de contingut amb el HEAD inicial. Això resol el bloqueig de comprovació del web públic dels lots anteriors. La versió corregida s'ha validat localment al runner; la comprovació de la propagació posterior a GitHub Pages és separada de la publicació del commit.
+A la primera execució, abans de les darreres correccions CSS, les onze pàgines i els quatre recursos públics (style.css, app.js, infografia.js i favicon.svg) han retornat HTTP 200 i coincidència exacta de contingut amb el HEAD inicial. Això resol el bloqueig de comprovació del web públic dels lots anteriors. La versió corregida s'ha validat localment al runner; la comprovació de la propagació posterior a GitHub Pages s'ha completat (vegeu la confirmació final).
 
 ## Contrast i impressió
 
@@ -145,6 +145,11 @@ Una resposta 200 no acredita per si sola la identitat del contingut ni l'accés 
 - Accés automatitzat restringit a 31 adreces base. Les corroboracions i discrepàncies bibliogràfiques queden als registres dels lots 3–5. No s'han canviat més URL sense evidència d'error.
 - Revisió amb lector de pantalla, inspecció visual completa de captures i PDF, contrast en tots els estats, zoom real al 400 %, navegadors Firefox i Safari i dispositius físics: no executats.
 - Contrast terminològic i fidelitat: es mantenen les limitacions dels lots 1–9, inclosos els conceptes sense fitxa terminològica inequívoca i la verificació empírica independent de les fonts.
-- Cal comprovar els fitxers del desplegament quan es propagui el commit final i repetir les proves pertinents en actualitzacions futures.
+- Desplegament final verificat; cal repetir les proves pertinents en actualitzacions futures.
 
 El pla d'auditoria es tanca amb els 12 lots executats, amb les limitacions explícites anteriors. Els percentatges del pla mesuren lots executats, no una garantia del 100 % de totes les verificacions.
+
+
+### Confirmació del desplegament final
+
+Després de publicar el commit `66e1775e892528644f40449fdd35d9c8ca8af3f9`, s'ha comprovat la propagació a GitHub Pages amb una petició GET independent per a cadascun dels 15 fitxers públics (11 pàgines HTML, style.css, app.js, infografia.js i favicon.svg). Resultat: 15/15 respostes HTTP 200 i coincidència exacta dels bytes amb la versió de proves publicada. [Execució de verificació](https://github.com/miquelangelfuentes/avaluacio-en-temps-ia/actions/runs/49858273178). Aquesta actualització documental no modifica els fitxers públics verificats.

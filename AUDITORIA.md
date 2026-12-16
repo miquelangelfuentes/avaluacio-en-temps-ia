@@ -98,3 +98,8 @@ Punt de partida: `13f510adb85b939be8c4d48bf348fba4bc8cff41`. Tres execucions de 
 ### Lot 12. Regressió final i tancament
 
 Punt de partida: `533b68d745e73ca25f3eab5575c3c620407bf81d`. Es comprova el desplegament inicial (15/15 fitxers amb HTTP 200 i coincidència exacta), les 80 adreces base externes (49 respostes 200, 29 respostes 403 i 2 respostes 405) i la regressió local. Es corregeixen els desbordaments amb text ampliat. Versió definitiva: 132/132 comprovacions visuals, 44/44 de redistribució amb text al 200 %, 44/44 anàlisis axe-core sense infraccions i 42/42 proves funcionals. [TANCAMENT-AUDITORIA.md](TANCAMENT-AUDITORIA.md) recull els resultats, el registre HTTP i les limitacions residuals. Es tanca el pla de dotze lots amb limitacions documentades.
+
+
+### Confirmació del desplegament final
+
+Després de publicar el commit `66e1775e892528644f40449fdd35d9c8ca8af3f9`, s'ha comprovat la propagació a GitHub Pages amb una petició GET independent per a cadascun dels 15 fitxers públics (11 pàgines HTML, style.css, app.js, infografia.js i favicon.svg). Resultat: 15/15 respostes HTTP 200 i coincidència exacta dels bytes amb la versió de proves publicada. [Execució de verificació](https://github.com/miquelangelfuentes/avaluacio-en-temps-ia/actions/runs/49858273178). Aquesta actualització documental no modifica els fitxers públics verificats.
