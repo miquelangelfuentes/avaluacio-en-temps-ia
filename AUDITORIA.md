@@ -43,11 +43,12 @@ Les comprovacions estructurals corresponen al codi font. No constitueixen una ce
 | 1. Contrast terminològic | Executat amb limitacions documentades | [TERMINOLOGIA.md](TERMINOLOGIA.md): 23 entrades o grups. |
 | 2. Aplicació terminològica | Executat | Equivalències, glosses i criteris aplicats a sis pàgines; integritat estructural comprovada. |
 | 3. Bibliografia OCDE | Executat amb limitacions | [VERIFICACIONS-OCDE.md](VERIFICACIONS-OCDE.md): 50 consultes directes; 15 pàgines recuperades, 31 alternatives, 1 suport secundari feble i 3 pendents de confirmació independent. |
-| 4–5. Fonts complementàries i incidències | Pendents | Inventari de 97 URL del web; resolució residual. |
+| 4. Fonts complementàries | Executat amb limitacions | [VERIFICACIONS-COMPLEMENTARIES.md](VERIFICACIONS-COMPLEMENTARIES.md): 47 URL inventariades, 30 adreces base i 17 fragments. |
+| 5. Incidències d'enllaços | Pendent | Reintents, alternatives i resolució de les incidències dels lots 3 i 4. |
 | 6–9. Fidelitat a l'OCDE | Pendents | Contrast per seccions. |
 | 10–12. Navegador, accessibilitat i tancament | Pendents | Proves funcionals i correccions. |
 
-Progrés del pla: 3/12 lots executats (25 %); no és un percentatge de verificacions resoltes.
+Progrés del pla: 4/12 lots executats (33,3 %); no és un percentatge de verificacions resoltes.
 
 ### Lot 2. Aplicació terminològica
 
@@ -56,3 +57,7 @@ Punt de partida: `d6895997ed9bded738a9bc4de31ce8432bc69cdf`. S'apliquen les deci
 ### Lot 3. Bibliografia de l'OCDE
 
 Punt de partida: `efa18c857a9411eb3dd437e55ab413ffe4c1e44b`. S'han intentat obrir les 50 destinacions i s'han fet cerques alternatives per a les no recuperades. Resultats: 15 pàgines originals recuperades, 31 registres alternatius identificats, 1 referència secundària feble i 3 casos sense confirmació independent. S'ha substituït l'URL de la referència 20 per una adreça del mateix article de The Guardian recuperada. La resta de referències i la numeració es mantenen. Vegeu [VERIFICACIONS-OCDE.md](VERIFICACIONS-OCDE.md). No es disposa de codis HTTP verificats per a tots els enllaços.
+
+### Lot 4. Fonts complementàries i altres enllaços
+
+Punt de partida: `d4a1a8719d7fe03f2ab2d7791119c1e458779f6d`. Les 47 adreces restants tenen un resultat individual: 14 bases recuperades, 15 bases identificades amb fonts alternatives, 1 base amb confirmació secundària i 17 fragments de PDF amb rang comprovat. Els dos documents de Sanmartí s'han recuperat per web i els dos documents de 2026 s'han contrastat amb les còpies aportades pel propietari; no s'ha acreditat l'accés HTTP als PDF de 2026. No s'han modificat les pàgines públiques. Vegeu [VERIFICACIONS-COMPLEMENTARIES.md](VERIFICACIONS-COMPLEMENTARIES.md). Els 97 URL tenen registre, no necessàriament verificació d'accés en temps real.
