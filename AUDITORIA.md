@@ -35,3 +35,15 @@ Revisió transversal de les onze pàgines HTML, els recursos compartits i els do
 - Resta pendent una comparació completa de la traducció amb l'informe original, una auditoria terminològica exhaustiva amb el TERMCAT i una prova d'accessibilitat amb lector de pantalla.
 
 Les comprovacions estructurals corresponen al codi font. No constitueixen una certificació WCAG ni una validació empírica dels exemples didàctics.
+
+## Seguiment dels 12 lots
+
+| Lot | Estat | Resultat |
+| --- | --- | --- |
+| 1. Contrast terminològic | Executat amb limitacions documentades | [TERMINOLOGIA.md](TERMINOLOGIA.md): 23 entrades o grups. |
+| 2. Aplicació terminològica | Pendent | Correccions i validació. |
+| 3–5. Enllaços externs | Pendents | Inventari inicial de 97 URL. |
+| 6–9. Fidelitat a l'OCDE | Pendents | Contrast per seccions. |
+| 10–12. Navegador, accessibilitat i tancament | Pendents | Proves funcionals i correccions. |
+
+Progrés del pla: 1/12 lots executats (8,3 %); no és un percentatge de verificacions resoltes.
