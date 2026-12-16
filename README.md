@@ -40,6 +40,8 @@ La [graella comparativa](https://miquelangelfuentes.github.io/avaluacio-en-temps
 | [3. Separar les activitats amb verificació de les activitats obertes a la IA](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html#enfocament-3) | [7. Incorporar moments de seguiment metacognitiu](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html#enfocament-7) |
 | [4. Contrastar evidències amb tasques aparellades](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html#enfocament-4) | |
 
+La graella es pot descarregar com a infografia PNG d'alta resolució (4.800 píxels d'amplada). La imatge es genera al navegador a partir del text de la taula HTML, de manera que incorpora les actualitzacions de contingut sense mantenir una còpia independent.
+
 La secció explica els conceptes per a docents sense coneixements previs d'aquests marcs. Inclou les cinc objeccions d'Austin a l'informe de l'OCDE, una proposta de seguiment metacognitiu abans, durant i després de l'ús de la IA, exemples de llengües, matemàtiques i ciències socials i orientacions per als equips docents. Les propostes conceptuals i els instruments pendents de validació es distingeixen dels resultats de recerca.
 
 ### Documents de referència
