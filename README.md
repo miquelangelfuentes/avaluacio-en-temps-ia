@@ -54,3 +54,5 @@ Menú d’una sola línia, amb desplaçament horitzontal en pantalles estretes i
 ## Del redisseny a la pràctica
 
 La [secció complementària](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html) presenta set enfocaments d’avaluació, amb exemples escolars i orientacions per recollir evidències d’aprenentatge. La introducció de l’article de Tina Austin i les altres fonts indicades serveixen de punt de partida. La secció no resumeix la part de pagament de l’article. Les referències complementàries són independents de les 50 de l’OCDE.
+
+El sistema editorial compartit manté l’amplada de lectura i els marges dels títols, paràgrafs, notes i comparacions. La portada i la bibliografia disposen d’una amplada més gran per facilitar la consulta. Els recursos CSS i JavaScript tenen una versió a l’URL per evitar la càrrega de còpies antigues de la memòria cau.
