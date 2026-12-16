@@ -34,6 +34,14 @@ if(pageToc){
  }
  function queueToc(){if(!scheduled){scheduled=true;requestAnimationFrame(highlightToc)}}
  window.addEventListener("scroll",queueToc,{passive:true});window.addEventListener("resize",queueToc);window.addEventListener("hashchange",queueToc);
- pageToc.addEventListener("click",e=>{if(compact.matches&&e.target.closest('a[href^="#"]'))pageToc.open=false});
+ pageToc.addEventListener("click",e=>{
+  const link=e.target.closest('a[href^="#"]');
+  if(!compact.matches||!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
+  const target=$(link.hash.slice(1));if(!target)return;
+  e.preventDefault();pageToc.open=false;
+  if(!target.hasAttribute("tabindex"))target.setAttribute("tabindex","-1");
+  location.hash=link.hash;
+  target.focus({preventScroll:true});target.scrollIntoView({block:"start"});queueToc();
+ });
  highlightToc();
 }
