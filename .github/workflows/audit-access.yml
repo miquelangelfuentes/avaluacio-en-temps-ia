@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright@1.58.2 axe-core@4.10.3
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install chromium
       - run: |
           python3 -m http.server 8000 --bind 127.0.0.1 > /tmp/avaluacio-http.log 2>&1 &
           node audit-access.mjs
