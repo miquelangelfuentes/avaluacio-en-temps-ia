@@ -56,3 +56,5 @@ Obriu [http://localhost:8000](http://localhost:8000) al navegador. Per publicar,
 - Publicar els canvis en un commit i comprovar la branca i el web desplegat. Diferenciar les proves sobre el codi de les proves en navegador.
 
 Aquesta llista és un procediment de manteniment, no una certificació de conformitat amb WCAG ni un registre de proves ja executades.
+
+- Mantenir la jerarquia d'encapçalaments, els rols semàntics de les notes i els grups etiquetats, i traslladar el focus a l'apartat seleccionat quan es plega l'índex mòbil. Repetir les proves amb axe-core i Chromium segons [VERIFICACIONS-ACCESSIBILITAT.md](VERIFICACIONS-ACCESSIBILITAT.md). Les proves automatitzades no substitueixen una revisió manual.

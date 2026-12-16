@@ -223,3 +223,7 @@ tbody td:nth-child(2){font-weight:750;width:20%;font-variant-numeric:tabular-num
 /* Auditoria transversal: colors d’impressió independents del tema actiu. */
 @media print{:root,:root[data-theme=dark]{color-scheme:light;--bg:#f4f8f7;--paper:#fff;--ink:#172d32;--muted:#465b60;--primary:#126055;--deep:#123f49;--mint:#b6efda;--soft:#e1f1ed;--line:#b8ceca;--control:#657e79;--focus:#086f65;--on-primary:#fff}.approach-table-wrap{overflow:visible}.page-sidebar{display:none!important}.approach-table thead,.approach-table tbody tr,.approach-table tbody th{color:#172d32;background:#fff}.approach-table tbody tr{break-inside:avoid-page}.checkpoint-grid h3,.approach-group{color:#172d32}}
 @supports not (container-type:inline-size){.approach-table-wrap{overflow-x:auto}.approach-table{min-width:54rem}@media print{.approach-table{min-width:0}}}
+
+/* Jerarquia semàntica de les connexions sense alterar la mida editorial. */
+#sanmarti .bridge-card>h2{font-size:1.25rem;font-weight:720;letter-spacing:-.015em;margin-bottom:.85rem}
+#sanmarti .compare h3{color:var(--primary);margin-bottom:.5rem}

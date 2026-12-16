@@ -50,9 +50,10 @@ Les comprovacions estructurals corresponen al codi font. No constitueixen una ce
 | 8. Redisseny de l'avaluació | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): p. 5–8; 20 ajustos i contrast de les set consideracions. |
 | 9. Consideracions institucionals | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): p. 8–9, bibliografia i crèdits; 19 ajustos i revisió transversal. |
 | 10. Visualització en navegador | Executat amb limitacions | [VERIFICACIONS-VISUALS.md](VERIFICACIONS-VISUALS.md): 132/132 combinacions sense incidències en les comprovacions automatitzades. |
-| 11–12. Accessibilitat i tancament | Pendents | Proves d'interacció, contrast, accessibilitat i regressió. |
+| 11. Accessibilitat i interacció | Executat amb limitacions | [VERIFICACIONS-ACCESSIBILITAT.md](VERIFICACIONS-ACCESSIBILITAT.md): 44/44 anàlisis sense infraccions i 42/42 proves funcionals superades després dels ajustos. |
+| 12. Tancament | Pendent | Proves de regressió i registre de limitacions residuals. |
 
-Progrés del pla: 10/12 lots executats (83,3 %); no és un percentatge de verificacions resoltes.
+Progrés del pla: 11/12 lots executats (91,7 %); no és un percentatge de verificacions resoltes.
 
 ### Lot 2. Aplicació terminològica
 
@@ -89,3 +90,7 @@ Punt de partida: `28888b968e7ab05981674a6b3523a0af25277c24`. Contrast de les qua
 ### Lot 10. Visualització en navegador
 
 Punt de partida: `bd196aace7e3a51d1cee33505bc3bcb57331955c`. L'accés directe a GitHub Pages i la descàrrega des de l'entorn local continuen bloquejats. S'ha executat Chromium amb Playwright 1.58.2 en Ubuntu 24.04 mitjançant una branca temporal de GitHub Actions que conserva els fitxers públics del HEAD inicial. Resultat: 132 combinacions (11 pàgines, 6 resolucions i 2 temes) sense incidències en els criteris automatitzats de visualització. S'han generat 44 captures de pantalla a dues resolucions i dos temes, però no s'ha pogut completar una inspecció humana de les imatges. No es modifica el web públic en absència d'una incidència demostrada. Vegeu [VERIFICACIONS-VISUALS.md](VERIFICACIONS-VISUALS.md). La branca audit/lot-10 conserva el codi de les proves i l'execució; no s'incorpora el workflow temporal a main. Les proves d'accessibilitat, interacció, altres navegadors i desplegament públic continuen pendents.
+
+### Lot 11. Accessibilitat i interacció
+
+Punt de partida: `13f510adb85b939be8c4d48bf348fba4bc8cff41`. Tres execucions de Chromium i axe-core en una branca de proves. Correccions: 13 notes semàntiques, 36 encapçalaments, focus de l'índex mòbil i dos rols de grup. Versió final: 44/44 anàlisis sense infraccions detectades i 42/42 proves funcionals superades. Es manté pendent la comprovació manual dels 174 avisos de contrast, la prova amb lector de pantalla i el desplegament públic. Vegeu [VERIFICACIONS-ACCESSIBILITAT.md](VERIFICACIONS-ACCESSIBILITAT.md). La validació d'impressió comprova estils i estat, no un PDF final. Les proves de regressió es faran al lot 12.
