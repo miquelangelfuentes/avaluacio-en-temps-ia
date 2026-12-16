@@ -56,3 +56,5 @@ Menú d’una sola línia, amb desplaçament horitzontal en pantalles estretes i
 La [secció complementària](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html) presenta set enfocaments d’avaluació, amb exemples escolars i orientacions per recollir evidències d’aprenentatge. La introducció de l’article de Tina Austin i les altres fonts indicades serveixen de punt de partida. La secció no resumeix la part de pagament de l’article. Les referències complementàries són independents de les 50 de l’OCDE.
 
 El sistema editorial compartit manté l’amplada de lectura i els marges dels títols, paràgrafs, notes i comparacions. La portada i la bibliografia disposen d’una amplada més gran per facilitar la consulta. Els recursos CSS i JavaScript tenen una versió a l’URL per evitar la càrrega de còpies antigues de la memòria cau.
+
+La distribució editorial diferencia les pàgines llargues, amb un índex local lateral persistent en ordinadors i plegable en pantalles estretes, de la portada i les pàgines breus. Els textos tenen una mesura de lectura independent de l’amplada de les comparacions, les taules i els esquemes.

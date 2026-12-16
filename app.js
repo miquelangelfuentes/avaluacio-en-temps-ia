@@ -15,3 +15,24 @@ let printState=[];window.addEventListener("beforeprint",()=>{printState=readingD
 // Manté visible l’apartat actiu quan el menú necessita desplaçament horitzontal.
 const moduleNav=document.querySelector(".module-nav"),activeModule=moduleNav?.querySelector('[aria-current="page"]');
 function keepActiveModuleVisible(){if(!moduleNav||!activeModule)return;const navRect=moduleNav.getBoundingClientRect(),itemRect=activeModule.getBoundingClientRect();if(itemRect.right>navRect.right-8)moduleNav.scrollLeft+=itemRect.right-navRect.right+16;else if(itemRect.left<navRect.left+8)moduleNav.scrollLeft-=navRect.left-itemRect.left+16;}keepActiveModuleVisible();window.addEventListener("resize",keepActiveModuleVisible);
+
+/* Índex local: plegat inicial en pantalles estretes i seguiment de la secció visible. */
+const pageToc=document.querySelector(".page-toc");
+if(pageToc){
+ const tocLinks=Array.from(pageToc.querySelectorAll('a[href^="#"]'));
+ const targets=tocLinks.map(a=>$(a.hash.slice(1)));
+ const compact=window.matchMedia("(max-width:56rem)");
+ function syncTocLayout(){pageToc.open=!compact.matches;}
+ syncTocLayout();compact.addEventListener("change",syncTocLayout);
+ let scheduled=false;
+ function highlightToc(){
+  let current=0;const threshold=Math.min(180,window.innerHeight*.28);
+  targets.forEach((el,i)=>{if(el&&el.getBoundingClientRect().top<=threshold)current=i});
+  tocLinks.forEach((a,i)=>{if(i===current)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current")});
+  scheduled=false;
+ }
+ function queueToc(){if(!scheduled){scheduled=true;requestAnimationFrame(highlightToc)}}
+ window.addEventListener("scroll",queueToc,{passive:true});window.addEventListener("resize",queueToc);window.addEventListener("hashchange",queueToc);
+ pageToc.addEventListener("click",e=>{if(compact.matches&&e.target.closest('a[href^="#"]'))pageToc.open=false});
+ highlightToc();
+}
