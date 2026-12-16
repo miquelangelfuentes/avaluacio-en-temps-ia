@@ -49,7 +49,7 @@ Els apartats de contrast relacionen la pràctica autònoma i la retroacció amb 
 - [Reforç dels aprenentatges fonamentals (setembre 2026)](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/7886/Refor%C3%A7_dels_aprenentatges_fonamentals.pdf)
 - [El Treball de Recerca en temps d’IA (octubre 2026)](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8043/TREBALL_DE_RECERCA_IA_DEF.pdf)
 
-Menú d’una sola línia, amb desplaçament horitzontal en pantalles estretes.
+Menú d’una sola línia, amb desplaçament horitzontal en pantalles estretes i l’apartat actiu visible. Les pàgines de lectura comparteixen una columna editorial de 65 caràcters aproximats; la portada i la bibliografia disposen d’una graella més ampla. Els desplegables de text llarg segueixen una única columna. Les comparacions es disposen en dues columnes quan hi ha prou espai.
 
 ## Del redisseny a la pràctica
 
