@@ -1,4 +1,4 @@
-# Contrast terminològic (lot 1 de 12)
+# Contrast i aplicació terminològica (lots 1 i 2 de 12)
 
 Data: 16 de desembre de 2026. HEAD de partida: `ba372936e0497ab316e92693b550cb9c4283b9d2`.
 
@@ -58,4 +58,4 @@ Aquest inventari documenta les decisions proposades abans d'aplicar-les al web e
 
 Les consultes han permès identificar 14 entrades o grups d'equivalències amb suport terminològic documentat i 9 decisions de traducció o ús contextual sense fitxa inequívoca recuperada. Les formes documentades en altres especialitats no es consideren automàticament normalitzades per a l'educació. No s'ha pogut completar un contrast individual amb totes les entrades del DIEC ni una cerca exhaustiva de totes les bases del Cercaterm. Alguns repertoris només s'han recuperat mitjançant els resultats indexats. L'absència d'una fitxa en les consultes no prova que no existeixi. La revisió dels passatges originals del Departament i de l'OCDE continua pendent dels lots corresponents.
 
-No s'ha modificat el contingut HTML en aquest lot. Les decisions es revisaran i aplicaran en el lot 2.
+El lot 1 no va modificar el contingut HTML. El lot 2 aplica les decisions en sis pàgines: fonaments, reptes, control, redisseny, connexions i pràctica. Es mantenen les denominacions contextuals de la guia i s'introdueixen les equivalències documentades i les glosses previstes. No es modifica la numeració bibliogràfica ni es presenten els termes emergents com a formes normalitzades. Les fonts terminològiques es mantenen en aquest document de manteniment, sense afegir enllaços externs nous al web públic. Les limitacions del contrast del lot 1 continuen vigents.

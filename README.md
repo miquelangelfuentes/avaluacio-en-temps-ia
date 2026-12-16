@@ -65,7 +65,7 @@ El codi incorpora HTML semàntic, enllaç de salt al contingut, navegació amb t
 
 ## Publicació i manteniment
 
-Web estàtic amb HTML, CSS i JavaScript, sense dependències externes necessàries per carregar les pàgines. GitHub Pages es configura amb la branca `main` i el directori arrel. Consulteu [MANTENIMENT.md](MANTENIMENT.md) per als criteris editorials, l'estructura dels fitxers i les comprovacions abans de publicar canvis. [AUDITORIA.md](AUDITORIA.md) recull els resultats i els límits de la revisió transversal.
+Web estàtic amb HTML, CSS i JavaScript, sense dependències externes necessàries per carregar les pàgines. GitHub Pages es configura amb la branca `main` i el directori arrel. Consulteu [MANTENIMENT.md](MANTENIMENT.md) per als criteris editorials, l'estructura dels fitxers i les comprovacions abans de publicar canvis. [AUDITORIA.md](AUDITORIA.md) recull els resultats i els límits de la revisió transversal. [TERMINOLOGIA.md](TERMINOLOGIA.md) documenta les equivalències i les decisions terminològiques de la guia.
 
 ## Llicències i atribució
 
