@@ -10,7 +10,7 @@ Font de contrast: OECD (2026), *Assessing students in an age of AI: Consideratio
 | --- | --- | --- |
 | Missatge 1: afectació de l'avaluació i evidència de capacitats | missatges.html, primer bloc i síntesi | El cos conserva la comparació amb el període anterior a la generalització de la IA. M01: es precisa la síntesi, que abans generalitzava a qualsevol ús de la IA, i es distingeix control de vigilància. |
 | Missatge 2: límits del control generalitzat, coneixements fonamentals i ús competent de la IA | missatges.html, segon bloc | Fidel. Es mantenen la cautela sobre eficàcia, recursos, risc per a l'aprenentatge i la necessitat potencial d'avaluar capacitats autònomes i amb IA. |
-| Missatge 3: motivació del redisseny i opinió experta | missatges.html, tercer bloc | M02: es recupera la doble motivació del redisseny i el caràcter orientatiu de les consideracions; l'original no afirma que la demanda de redisseny ja existís abans de la IA. |
+| Missatge 3: motivació del redisseny i opinió experta | missatges.html, tercer bloc | M02: es recupera la doble motivació del redisseny i el caràcter orientatiu de les consideracions; el missatge clau de la p. 1 no formula aquesta afirmació temporal. El desenvolupament de la p. 5 sí que indica que la necessitat de redisseny és anterior a la generalització de la IA; aquesta afirmació es conserva a redisseny.html. |
 | Consideració a: objectius i resultats | missatges.html, llista a | Fidel. |
 | Consideració b: formats i condicions | missatges.html, llista b | M03: activitats d'avaluació, no només proves. Es conserva la possibilitat de supervisió o absència de supervisió. |
 | Consideració c: coordinació de programa | missatges.html, llista c | Fidel. |
@@ -90,3 +90,27 @@ Font: PDF original de l'OCDE (880142bc-en.pdf), p. 5–8, recuperat de la còpia
 | Requadres complementaris | Es mantenen diferenciats mitjançant les etiquetes de lectura comparada, contrast, convergència o relació interpretativa. En aquest lot no es revalida individualment cadascuna de les paràfrasis de Sanmartí ni dels documents del Departament. |
 
 S'han aplicat 20 ajustos textuals a redisseny.html. No s'han alterat l'ordre de les set consideracions, les citacions, els identificadors, els enllaços ni els exemples de l'original. La revisió comprova fidelitat semàntica respecte del PDF, no validesa empírica independent de les fonts citades ni la interpretació jurídica del Reglament d'IA. Les proves visuals continuen pendents.
+
+
+## Lot 9. Consideracions institucionals i revisió transversal
+
+Data: 16 de desembre de 2026. HEAD inicial: `28888b968e7ab05981674a6b3523a0af25277c24`.
+
+Font: PDF original (880142bc-en.pdf), p. 8–9, consultat a la còpia aportada; p. 9–13 per a la bibliografia i p. 14 per a les condicions d'atribució. Es revisa també la coherència dels apartats contrastats als lots 6–8 i les síntesis de l'OCDE a les pàgines complementàries.
+
+| Unitat original | Resultat del contrast |
+| --- | --- |
+| Introducció institucional, p. 8 | I01–I02: es recupera explícitament que les polítiques no poden substituir el criteri pedagògic i s'amplia la síntesi inicial a les quatre consideracions. Es preserven la confiança en les titulacions, la col·laboració i les referències 11 i 25. |
+| 1. Verificació, p. 8 | I03–I04: es recuperen les condicions de realització i la selecció estratègica de les activitats de superació obligatòria per verificar resultats clau i competències. Es mantenen supervisió, interaccions en directe, proporcionalitat, accessibilitat i la possibilitat d'utilitzar IA en condicions controlades. |
+| 2. Suport al professorat, p. 8 | I05–I07: es precisa la magnitud dels recursos, es fa explícit que donar suport al redisseny no obliga a integrar IA en currículums ni avaluació, es recuperen els continguts i enfocaments d'ensenyament i avaluació, el suport del sistema, el temps dedicat i els actors responsables dels pilots, iniciatives i recerca. |
+| 3. Capacitat i flexibilitat, p. 8 | I08–I09: es recupera que el redisseny no hauria de ser puntual i que els equips de programa i els organismes de garantia de qualitat tenen responsabilitats específiques. Es conserva el seguiment continu entre avaluacions periòdiques i la garantia de qualitat. |
+| 4. Participació i evidències, p. 9 | I10: precisió sintàctica en el disseny i aplicació dels canvis. Es mantenen l'alumnat, el professorat, els agents externs i les evidències sobre validesa, competències, qualitat de l'aprenentatge i confiança. |
+| Metodologia i autoria, p. 9 | Les atribucions, els noms de les persones consultades i la descripció de l'assistència d'IA i la supervisió humana es mantenen d'acord amb el text original. |
+| Crèdits i llicència, p. 14 | X09: s'incorpora la versió catalana de l'avís d'adaptació no oficial; es conserven íntegrament els dos avisos anglesos prescrits i les condicions sobre tercers i identitat visual. |
+| Revisió transversal | X01 corregeix una errada de concordança introduïda al lot 7; X02–X05 harmonitzen la formulació de les consideracions; X06–X07 recuperen el caràcter orientatiu de la reducció d'activitats qualificadores i el caràcter potencial de la delegació relacional; X08 identifica els missatges inicials com a missatges, no conclusions. Es precisa una observació del registre del lot 6: l'afirmació sobre la necessitat de redisseny anterior a la generalització de la IA sí que és a la p. 5. |
+
+### Bibliografia i abast acumulat
+
+S'han comparat les 50 descripcions bibliogràfiques de fonts.html amb les p. 9–13 del PDF. Les 50 coincideixen després de normalitzar la puntuació, els salts de línia i els números de referència intercalats en l'extracció. Els 34 DOI apareixen exactament a l'original, sense diferències més enllà de la maquetació. De les 50 adreces actuals, 49 coincideixen amb les que es poden reconstruir a partir del text del PDF; l'excepció és la ref. 4 (QAA), substituïda al lot 5 pel PDF oficial de l'informe. L'adreça de The Guardian corregida al lot 3 també coincideix amb l'extracció actual del PDF. Les incidències sobre disponibilitat externa i registres editorials es mantenen al seu document específic.
+
+S'han executat els quatre lots de fidelitat (6–9): les sis pàgines principals que adapten els apartats de les p. 1–9, l'exemple i el requadre estadístic, les atribucions de l'informe i els avisos de llicència. També s'han contrastat les descripcions bibliogràfiques. Es manté el format d'adaptació, no de traducció literal. Aquest lot introdueix 19 ajustos a vuit pàgines públiques. Es conserven les aportacions complementàries diferenciades; no s'ha repetit una verificació exhaustiva de cadascuna de les fonts de Sanmartí, del Departament o d'Austin, ni una validació empírica o jurídica independent. La fase 3 queda executada. Continuen pendents les proves visuals, funcionals i d'accessibilitat dels lots 10–12.
