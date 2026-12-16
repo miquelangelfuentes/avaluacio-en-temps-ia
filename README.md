@@ -40,7 +40,7 @@ Les notes són una lectura comparada pròpia, no una adaptació dels documents d
 
 ## Estructura multipàgina
 
-Deu pàgines HTML amb navegació pròpia i CSS/JavaScript compartits. La lectura resumida és el mode inicial dels apartats desplegables; el text complet es conserva. La pàgina Connexions pedagògiques ofereix una lectura comparada amb exemples propis explícitament diferenciats dels textos originals. Les referències de l’OCDE mantenen la numeració i els enllaços entre pàgines. Els enllaços antics amb fragments redirigeixen des de la portada amb JavaScript.
+Onze pàgines HTML amb navegació pròpia i CSS/JavaScript compartits. La lectura resumida és el mode inicial dels apartats desplegables; el text complet es conserva. La pàgina Connexions pedagògiques ofereix una lectura comparada amb exemples propis explícitament diferenciats dels textos originals. Les referències de l’OCDE mantenen la numeració i els enllaços entre pàgines. Els enllaços antics amb fragments redirigeixen des de la portada amb JavaScript.
 
 ## Contrast amb les orientacions de 2026
 
@@ -50,3 +50,7 @@ Els apartats de contrast relacionen la pràctica autònoma i la retroacció amb 
 - [El Treball de Recerca en temps d’IA (octubre 2026)](https://repositori.educacio.gencat.cat/bitstream/handle/20.500.12694/8043/TREBALL_DE_RECERCA_IA_DEF.pdf)
 
 Menú d’una sola línia, amb desplaçament horitzontal en pantalles estretes.
+
+## Del redisseny a la pràctica
+
+La [secció complementària](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html) recull reflexions sobre la validesa de les evidències, set enfocaments documentats, exemples escolars i acords de centre. Parteix del debat que planteja Tina Austin i de publicacions consultables, sense atribuir-li el contingut de l’article d’accés restringit. Les referències complementàries es mantenen separades de les 50 de l’OCDE.
