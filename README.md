@@ -57,7 +57,7 @@ Les [referències de la secció pràctica](https://miquelangelfuentes.github.io/
 
 ## Lectura, accessibilitat i privacitat
 
-El web consta d'onze pàgines HTML. Les sis pàgines més extenses disposen d'un índex lateral en ordinadors i d'un índex plegable en pantalles estretes. L'amplada del text expositiu es controla independentment de la dels blocs comparatius. La graella d'Austin manté els cinc camps també en mòbils, on es presenta cada fila en vertical.
+El web consta d'onze pàgines HTML. Sis pàgines extenses disposen d'un índex lateral en ordinadors i d'un índex plegable en pantalles estretes. L'amplada del text expositiu es controla independentment de la dels blocs comparatius. La graella d'Austin manté els cinc camps també en mòbils, on es presenta cada fila en vertical.
 
 Els apartats desplegables ofereixen una vista resumida i permeten consultar el desenvolupament complet. La cerca bibliogràfica de les 50 referències de l'OCDE funciona localment. El tema clar és el predeterminat; el tema i la preferència de lectura es desen al navegador. No cal crear cap compte ni enviar dades a un servidor de l'aplicació. Els enllaços externs estan subjectes a les condicions dels webs de destinació.
 
@@ -65,7 +65,7 @@ El codi incorpora HTML semàntic, enllaç de salt al contingut, navegació amb t
 
 ## Publicació i manteniment
 
-Web estàtic amb HTML, CSS i JavaScript, sense dependències externes necessàries per carregar les pàgines. GitHub Pages es configura amb la branca `main` i el directori arrel. Consulteu [MANTENIMENT.md](MANTENIMENT.md) per als criteris editorials, l'estructura dels fitxers i les comprovacions abans de publicar canvis.
+Web estàtic amb HTML, CSS i JavaScript, sense dependències externes necessàries per carregar les pàgines. GitHub Pages es configura amb la branca `main` i el directori arrel. Consulteu [MANTENIMENT.md](MANTENIMENT.md) per als criteris editorials, l'estructura dels fitxers i les comprovacions abans de publicar canvis. [AUDITORIA.md](AUDITORIA.md) recull els resultats i els límits de la revisió transversal.
 
 ## Llicències i atribució
 

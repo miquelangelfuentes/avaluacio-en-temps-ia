@@ -1,0 +1,37 @@
+# Auditoria de coherència
+
+Data: 16 de desembre de 2026. Punt de partida: `13dd3a62532d5b4a895cc3d7b1ee33c1fca830d2`.
+
+## Abast i resultats
+
+Revisió transversal de les onze pàgines HTML, els recursos compartits i els documents de manteniment. El contingut principal de l'OCDE es manté diferenciat de la lectura comparada i de les aportacions d'Austin.
+
+| Comprovació | Resultat després dels ajustos |
+| --- | --- |
+| Pàgines i menús | 11 pàgines; ordre i apartat actiu coherents. |
+| Enllaços interns entre pàgines i fragments | 430 ocurrències comprovades, sense destinacions inexistents. |
+| Identificadors HTML | Sense duplicats dins de cada pàgina. |
+| Referències de l'OCDE | 50 entrades intactes; totes citades i amb numeració coherent. |
+| Referències de la secció pràctica | 20 entrades. |
+| Graella d'Austin | 5 columnes i 7 files; títols idèntics a la graella, el desenvolupament i el README. |
+| Adreces externes | 97 destinacions úniques en els enllaços HTML; atributs d'obertura i seguretat comprovats. No equival a una verificació de disponibilitat. |
+| Fragments antics des de la portada | 135 destinacions existents al codi. |
+| Descàrrega PNG | El codi manté la generació des del text de la graella, l'atribució, les cinc columnes i l'absència de l'adreça de la guia i del text redundant. |
+| Criteris ortogràfics | Sense majúscules indegudes després de les etiquetes Utilitat i Limitacions, ni punt volat usat com a separador a les pàgines o a l'exportació. |
+
+## Ajustos introduïts
+
+- Identificació explícita de les set consideracions de l'OCDE i els set enfocaments d'Austin, també en les descripcions de les pàgines.
+- Distinció entre validesa i fiabilitat en una pregunta de la graella. Precisió del risc de delegar les tasques cognitives necessàries per aprendre.
+- Descripció de l'AIAS 2.1 segons la [pàgina oficial](https://aiassessmentscale.com/) i títol complet de l'[article de 2024](https://doi.org/10.53761/q3azde36).
+- Correspondència dels objectius i proximitat temporal de les tasques aparellades, d'acord amb [Roe, Perkins i Giray (2026)](https://open-publishing.org/journals/index.php/jalt/article/view/6060).
+- Coherència de la terminologia de retroacció i dels encapçalaments del seguiment metacognitiu. Les aportacions conceptuals no es presenten com a efectes garantits.
+- Versions comunes dels recursos compartits, ampliació de la compatibilitat dels fragments, ajust de l'índex al final de la pàgina i colors d'impressió independents del tema fosc. Alternativa amb desplaçament horitzontal per a navegadors sense consultes de contenidor CSS.
+
+## Comprovacions pendents
+
+- El web desplegat a GitHub Pages no ha estat accessible amb l'eina de consulta emprada durant aquesta revisió. No s'ha completat una inspecció visual de totes les pàgines ni una prova funcional en navegador dels ajustos.
+- El contrast extern ha estat selectiu (AIAS, Assessment Twins, validesa, dues vies i altres marcs prioritaris). No s'han verificat individualment les 97 destinacions externes, ni la totalitat de les pàgines citades dels documents originals. L'accés directe a alguns articles ha estat limitat.
+- Resta pendent una comparació completa de la traducció amb l'informe original, una auditoria terminològica exhaustiva amb el TERMCAT i una prova d'accessibilitat amb lector de pantalla.
+
+Les comprovacions estructurals corresponen al codi font. No constitueixen una certificació WCAG ni una validació empírica dels exemples didàctics.

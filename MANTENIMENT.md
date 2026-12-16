@@ -21,7 +21,7 @@ Aquest document recull els criteris per actualitzar el web sense alterar la proc
 
 - Distingir les afirmacions de l'OCDE, les aportacions d'Austin i les propostes didàctiques pròpies. Conservar les cauteles de les fonts i indicar quan la recerca se centra en educació superior.
 - Preservar la numeració original de les 50 referències de l'OCDE i els identificadors `ref-N`. Les fonts de contrast i les referències de la secció pràctica mantenen identificadors independents.
-- Mantenir els set enfocaments d'Austin en l'ordre original i els cinc camps de la graella. Qualsevol exemple adaptat a l'escola s'ha de distingir de l'original.
+- Mantenir els set enfocaments d'Austin en l'ordre original i els cinc camps de la graella. Fer coincidir els títols de les files, el desenvolupament i el README; diferenciar els enfocaments d'Austin de les set consideracions de l'OCDE. Qualsevol exemple adaptat a l'escola s'ha de distingir de l'original.
 - Utilitzar català estàndard i un registre expositiu accessible al professorat. Explicar els termes especialitzats quan apareixen per primera vegada. Evitar preguntes retòriques i repeticions prescindibles. Conservar les preguntes orientadores de la graella perquè formen part del marc original.
 - Fer servir *avaluació qualificadora* per a *summative assessment* quan correspongui, d'acord amb l'ús de Neus Sanmartí, i *retroacció* en el text de la guia. Consultar el TERMCAT quan sigui pertinent. No atribuir al TERMCAT la normalització de termes com *miratge de fals domini*, *delegació cognitiva* o *delegació relacional* sense una font terminològica que ho acrediti.
 - Prioritzar les fonts originals i enllaçar-les amb DOI o URL oficial quan sigui possible. No presentar una proposta conceptual com una intervenció validada ni inferir resultats que no reculli l'estudi.
@@ -47,7 +47,7 @@ Obriu [http://localhost:8000](http://localhost:8000) al navegador. Per publicar,
 
 - Verificar que totes les pàgines es carreguen i que els enllaços interns apunten a identificadors existents i únics.
 - Comprovar que es conserven les 50 entrades de l'OCDE, les citacions i l'atribució de les fonts complementàries. Si s'afegeixen referències, actualitzar el README quan calgui.
-- Comprovar la graella d'Austin: cinc columnes i set files de contingut, amb tots els camps visibles en format vertical quan l'amplada és insuficient.
+- Comprovar la graella d'Austin: cinc columnes i set files de contingut, amb tots els camps visibles en format vertical quan l'amplada és insuficient. Comprovar que el títol de cada fila coincideix amb l'encapçalament de la seva explicació i amb el README.
 - Provar la descàrrega PNG de la graella: comprovar el text de les cinc columnes, les set files, l'atribució, les dimensions i la llegibilitat de la imatge generada. L'enllaç de descàrrega ha de ser visible i el peu de la infografia ha d'incloure l'atribució i la font original, sense l'adreça del web de la guia. L'amplada és de 4.800 píxels; l'alçada s'ajusta al contingut i pot variar amb la tipografia del navegador.
 - Inspeccionar la visualització en ordinador, tauleta i mòbil, amb tema clar i fosc. Revisar la navegació amb teclat, el focus, l'índex local, els desplegables, la cerca de referències i la impressió.
 - Comprovar els enllaços externs nous o modificats i registrar les fonts d'accés restringit o que no s'hagin pogut verificar.
