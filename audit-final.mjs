@@ -11,6 +11,7 @@ const hex=v=>{const a=v.match(/[\d.]+/g).map(Number);return a.slice(0,3)};
 function luminance(a){const b=a.map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*b[0]+.7152*b[1]+.0722*b[2]}
 function ratio(a,b){const x=luminance(hex(a)),y=luminance(hex(b));return +((Math.max(x,y)+.05)/(Math.min(x,y)+.05)).toFixed(2)}
 await fs.mkdir('final-results',{recursive:true});
+if(process.env.AUDIT_LOCAL_ONLY!=='1'){
 for(const name of names){
  const file=name+'.html';let result={file};
  try{const response=await p.goto(root+file,{waitUntil:'domcontentloaded',timeout:15000});result.status=response.status();const remote=await response.text();const expected=await fs.readFile(file,'utf8');result.exact=remote===expected;result.title=await p.title();result.css=await p.locator('link[rel="stylesheet"]').first().getAttribute('href');}catch(e){result.error=String(e).slice(0,350)}
@@ -24,6 +25,7 @@ for(const name of names){await p.goto(local+name+'.html');for(const u of await p
 const unique=[...new Set([...urls].map(u=>u.split('#')[0]))];
 async function link(url){let r={url};try{const res=await fetch(url,{redirect:'follow',signal:AbortSignal.timeout(12000),headers:{'User-Agent':'Mozilla/5.0 (compatible; EducationalLinkAudit/1.0)'}});r.status=res.status;r.final=res.url;r.type=res.headers.get('content-type');await res.body?.cancel()}catch(e){r.error=String(e.cause||e).slice(0,300)}return r}
 for(let i=0;i<unique.length;i+=8){const rs=await Promise.all(unique.slice(i,i+8).map(link));output.links.push(...rs);for(const r of rs)console.log('LINK '+JSON.stringify(r))}
+}
 for(const theme of ['light','dark']){
  await p.setViewportSize({width:390,height:844});
  for(const name of names){

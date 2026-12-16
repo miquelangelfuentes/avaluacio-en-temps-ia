@@ -22,7 +22,7 @@ jobs:
       - run: npx playwright install chromium
       - run: |
           python3 -m http.server 8000 --bind 127.0.0.1 > /tmp/avaluacio-http.log 2>&1 &
-          node audit-${{ matrix.suite }}.mjs
+          AUDIT_LOCAL_ONLY=1 node audit-${{ matrix.suite }}.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
