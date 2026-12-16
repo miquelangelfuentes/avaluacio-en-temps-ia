@@ -46,10 +46,11 @@ Les comprovacions estructurals corresponen al codi font. No constitueixen una ce
 | 4. Fonts complementàries | Executat amb limitacions | [VERIFICACIONS-COMPLEMENTARIES.md](VERIFICACIONS-COMPLEMENTARIES.md): 47 URL inventariades, 30 adreces base i 17 fragments. |
 | 5. Incidències d'enllaços | Executat amb limitacions | [INCIDENCIES-ENLLACOS.md](INCIDENCIES-ENLLACOS.md): dues destinacions actualitzades i incidències residuals documentades. |
 | 6. Missatges clau i fonaments | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): contrast amb el PDF original, p. 1–2; 14 ajustos. |
-| 7–9. Fidelitat a l'OCDE | Pendents | Reptes i control, redisseny, consideracions institucionals. |
+| 7. Reptes i límits del control | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): p. 2–5; 23 ajustos i contrast de les xifres del requadre 1. |
+| 8–9. Fidelitat a l'OCDE | Pendents | Redisseny i consideracions institucionals. |
 | 10–12. Navegador, accessibilitat i tancament | Pendents | Proves funcionals i correccions. |
 
-Progrés del pla: 6/12 lots executats (50 %); no és un percentatge de verificacions resoltes.
+Progrés del pla: 7/12 lots executats (58,3 %); no és un percentatge de verificacions resoltes.
 
 ### Lot 2. Aplicació terminològica
 
@@ -70,3 +71,7 @@ Punt de partida: `65ccbeb22fc320d6a9c72483862e9ee895a73dbb`. S'actualitzen l'enl
 ### Lot 6. Fidelitat dels missatges clau i els fonaments
 
 Punt de partida: `d4ee8de68f25d19e1c15feca3de66dedac553b34`. Contrast dels quatre missatges clau i la introducció amb les pàgines 1 i 2 del PDF original aportat. S'han aplicat 14 ajustos textuals, recuperant matisos de significat i el caràcter orientatiu de les recomanacions, i distingint el glossari complementari del text original. Vegeu [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md). No s'han canviat enllaços ni identificadors. La revisió dels apartats següents i les proves visuals continuen pendents.
+
+### Lot 7. Fidelitat dels reptes i els límits del control
+
+Punt de partida: `ec0aea43308f279f6afb2ce8dfaabf2808655580`. Contrast amb les p. 2–5 del PDF original. S'han aplicat 23 ajustos textuals per recuperar el grau de certesa, l'abast de les afirmacions sobre el control i els matisos de les dades autodeclarades. Les xifres del requadre 1 coincideixen amb l'original i es mantenen. Vegeu [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md). No s'han modificat els enllaços ni els identificadors. Resta pendent la verificació empírica independent de les dades i la inspecció visual.
