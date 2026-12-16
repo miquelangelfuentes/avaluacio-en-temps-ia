@@ -1,0 +1,27 @@
+name: Auditoria accessibilitat
+on:
+  push:
+    branches:
+      - audit/lot-11
+permissions:
+  contents: read
+jobs:
+  accessibility:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.58.2 axe-core@4.10.3
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8000 --bind 127.0.0.1 > /tmp/avaluacio-http.log 2>&1 &
+          node audit-access.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: auditoria-accessibilitat
+          path: access-results/
+          retention-days: 7
