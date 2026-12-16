@@ -42,12 +42,17 @@ Les comprovacions estructurals corresponen al codi font. No constitueixen una ce
 | --- | --- | --- |
 | 1. Contrast terminològic | Executat amb limitacions documentades | [TERMINOLOGIA.md](TERMINOLOGIA.md): 23 entrades o grups. |
 | 2. Aplicació terminològica | Executat | Equivalències, glosses i criteris aplicats a sis pàgines; integritat estructural comprovada. |
-| 3–5. Enllaços externs | Pendents | Inventari inicial de 97 URL. |
+| 3. Bibliografia OCDE | Executat amb limitacions | [VERIFICACIONS-OCDE.md](VERIFICACIONS-OCDE.md): 50 consultes directes; 15 pàgines recuperades, 31 alternatives, 1 suport secundari feble i 3 pendents de confirmació independent. |
+| 4–5. Fonts complementàries i incidències | Pendents | Inventari de 97 URL del web; resolució residual. |
 | 6–9. Fidelitat a l'OCDE | Pendents | Contrast per seccions. |
 | 10–12. Navegador, accessibilitat i tancament | Pendents | Proves funcionals i correccions. |
 
-Progrés del pla: 2/12 lots executats (16,7 %); no és un percentatge de verificacions resoltes.
+Progrés del pla: 3/12 lots executats (25 %); no és un percentatge de verificacions resoltes.
 
 ### Lot 2. Aplicació terminològica
 
 Punt de partida: `d6895997ed9bded738a9bc4de31ce8432bc69cdf`. S'apliquen les decisions de TERMINOLOGIA.md sobre avaluació qualificadora, carpeta d'aprenentatge, dispositius portables, IA agentiva i equivalents anglesos dels conceptes emergents. Es conserven la terminologia de Sanmartí, els títols dels set enfocaments, les citacions i l'estructura del web. No s'incorporen noves destinacions externes a les pàgines HTML. Els lots 3–12 i les limitacions documentades al lot 1 continuen pendents.
+
+### Lot 3. Bibliografia de l'OCDE
+
+Punt de partida: `efa18c857a9411eb3dd437e55ab413ffe4c1e44b`. S'han intentat obrir les 50 destinacions i s'han fet cerques alternatives per a les no recuperades. Resultats: 15 pàgines originals recuperades, 31 registres alternatius identificats, 1 referència secundària feble i 3 casos sense confirmació independent. S'ha substituït l'URL de la referència 20 per una adreça del mateix article de The Guardian recuperada. La resta de referències i la numeració es mantenen. Vegeu [VERIFICACIONS-OCDE.md](VERIFICACIONS-OCDE.md). No es disposa de codis HTTP verificats per a tots els enllaços.
