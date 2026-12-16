@@ -26,6 +26,8 @@ Aquest document recull els criteris per actualitzar el web sense alterar la proc
 - Prioritzar les fonts originals i enllaçar-les amb DOI o URL oficial quan sigui possible. No presentar una proposta conceptual com una intervenció validada ni inferir resultats que no reculli l'estudi.
 - Respectar les llicències i els permisos de tercers. No reproduir el text complet de l'article d'Austin ni documents amb restriccions de transformació; atribuir la graella a l'autora i distingir-la dels exemples originals de la guia.
 
+- Escriure amb minúscula inicial després dels dos punts quan introdueixen una explicació, un exemple o una enumeració dins de la mateixa frase. Mantenir les majúscules que corresponguin a noms propis, sigles, citacions literals i altres casos previstos per la normativa ortogràfica.
+
 ## Manteniment tècnic
 
 Les pàgines es poden consultar localment sense compilació. Per provar-les amb un servidor HTTP local:
