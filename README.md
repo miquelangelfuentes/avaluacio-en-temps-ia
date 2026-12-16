@@ -53,4 +53,4 @@ Menú d’una sola línia, amb desplaçament horitzontal en pantalles estretes.
 
 ## Del redisseny a la pràctica
 
-La [secció complementària](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html) recull reflexions sobre la validesa de les evidències, set enfocaments documentats, exemples escolars i acords de centre. Parteix del debat que planteja Tina Austin i de publicacions consultables, sense atribuir-li el contingut de l’article d’accés restringit. Les referències complementàries es mantenen separades de les 50 de l’OCDE.
+La [secció complementària](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html) presenta set enfocaments d’avaluació, amb exemples escolars i orientacions per recollir evidències d’aprenentatge. La introducció de l’article de Tina Austin i les altres fonts indicades serveixen de punt de partida. La secció no resumeix la part de pagament de l’article. Les referències complementàries són independents de les 50 de l’OCDE.
