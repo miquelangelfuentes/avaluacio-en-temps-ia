@@ -80,3 +80,7 @@ El web s'ha elaborat amb assistència d'IA generativa. És una adaptació indepe
 In the event of any discrepancy between the original work and the translation, only the text of original work should be considered valid.
 
 This is an adaptation of an original work by the OECD. The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the OECD or of its Member countries.
+
+## Auditoria de la guia
+
+El pla de dotze lots de revisió terminològica, bibliogràfica, de fidelitat a l'original i de regressió visual i funcional es recull a [AUDITORIA.md](AUDITORIA.md). Els resultats finals, les comprovacions HTTP i les limitacions residuals són a [TANCAMENT-AUDITORIA.md](TANCAMENT-AUDITORIA.md). Els criteris per a actualitzacions posteriors són a [MANTENIMENT.md](MANTENIMENT.md).

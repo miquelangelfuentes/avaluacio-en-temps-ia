@@ -55,6 +55,7 @@ Obriu [http://localhost:8000](http://localhost:8000) al navegador. Per publicar,
 - Comprovar els enllaços externs nous o modificats i registrar les fonts d'accés restringit o que no s'hagin pogut verificar.
 - Publicar els canvis en un commit i comprovar la branca i el web desplegat. Diferenciar les proves sobre el codi de les proves en navegador.
 
-Aquesta llista és un procediment de manteniment, no una certificació de conformitat amb WCAG ni un registre de proves ja executades.
-
 - Mantenir la jerarquia d'encapçalaments, els rols semàntics de les notes i els grups etiquetats, i traslladar el focus a l'apartat seleccionat quan es plega l'índex mòbil. Repetir les proves amb axe-core i Chromium segons [VERIFICACIONS-ACCESSIBILITAT.md](VERIFICACIONS-ACCESSIBILITAT.md). Les proves automatitzades no substitueixen una revisió manual.
+- Provar la redistribució amb mida del text al 200 % en amplades estretes. Repetir les matrius de regressió descrites a [TANCAMENT-AUDITORIA.md](TANCAMENT-AUDITORIA.md), comprovar la propagació del desplegament i registrar les restriccions HTTP sense confondre-les amb enllaços trencats.
+
+Aquesta llista és un procediment de manteniment, no una certificació de conformitat amb WCAG ni un registre de proves ja executades.

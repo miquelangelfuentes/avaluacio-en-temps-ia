@@ -51,9 +51,9 @@ Les comprovacions estructurals corresponen al codi font. No constitueixen una ce
 | 9. Consideracions institucionals | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): p. 8–9, bibliografia i crèdits; 19 ajustos i revisió transversal. |
 | 10. Visualització en navegador | Executat amb limitacions | [VERIFICACIONS-VISUALS.md](VERIFICACIONS-VISUALS.md): 132/132 combinacions sense incidències en les comprovacions automatitzades. |
 | 11. Accessibilitat i interacció | Executat amb limitacions | [VERIFICACIONS-ACCESSIBILITAT.md](VERIFICACIONS-ACCESSIBILITAT.md): 44/44 anàlisis sense infraccions i 42/42 proves funcionals superades després dels ajustos. |
-| 12. Tancament | Pendent | Proves de regressió i registre de limitacions residuals. |
+| 12. Tancament | Executat amb limitacions | [TANCAMENT-AUDITORIA.md](TANCAMENT-AUDITORIA.md): regressió final, comprovació HTTP i correccions de redistribució. |
 
-Progrés del pla: 11/12 lots executats (91,7 %); no és un percentatge de verificacions resoltes.
+Progrés del pla: 12/12 lots executats (100 %); no és un percentatge de verificacions resoltes.
 
 ### Lot 2. Aplicació terminològica
 
@@ -94,3 +94,7 @@ Punt de partida: `bd196aace7e3a51d1cee33505bc3bcb57331955c`. L'accés directe a 
 ### Lot 11. Accessibilitat i interacció
 
 Punt de partida: `13f510adb85b939be8c4d48bf348fba4bc8cff41`. Tres execucions de Chromium i axe-core en una branca de proves. Correccions: 13 notes semàntiques, 36 encapçalaments, focus de l'índex mòbil i dos rols de grup. Versió final: 44/44 anàlisis sense infraccions detectades i 42/42 proves funcionals superades. Es manté pendent la comprovació manual dels 174 avisos de contrast, la prova amb lector de pantalla i el desplegament públic. Vegeu [VERIFICACIONS-ACCESSIBILITAT.md](VERIFICACIONS-ACCESSIBILITAT.md). La validació d'impressió comprova estils i estat, no un PDF final. Les proves de regressió es faran al lot 12.
+
+### Lot 12. Regressió final i tancament
+
+Punt de partida: `533b68d745e73ca25f3eab5575c3c620407bf81d`. Es comprova el desplegament inicial (15/15 fitxers amb HTTP 200 i coincidència exacta), les 80 adreces base externes (49 respostes 200, 29 respostes 403 i 2 respostes 405) i la regressió local. Es corregeixen els desbordaments amb text ampliat. Versió definitiva: 132/132 comprovacions visuals, 44/44 de redistribució amb text al 200 %, 44/44 anàlisis axe-core sense infraccions i 42/42 proves funcionals. [TANCAMENT-AUDITORIA.md](TANCAMENT-AUDITORIA.md) recull els resultats, el registre HTTP i les limitacions residuals. Es tanca el pla de dotze lots amb limitacions documentades.
