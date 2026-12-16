@@ -53,7 +53,7 @@ Menú d’una sola línia, amb desplaçament horitzontal en pantalles estretes i
 
 ## Del redisseny a la pràctica
 
-La [secció complementària](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html) presenta set enfocaments d’avaluació, amb exemples escolars i orientacions per recollir evidències d’aprenentatge. La classificació de Tina Austin (16 de desembre de 2026) s’hi presenta en una graella adaptada amb atribució, juntament amb una lectura crítica de les cinc qüestions que planteja a l’OCDE i exemples escolars propis. Les referències complementàries són independents de les 50 de l’OCDE.
+La [secció complementària](https://miquelangelfuentes.github.io/avaluacio-en-temps-ia/practica.html) presenta set enfocaments d’avaluació, amb exemples escolars i orientacions per recollir evidències d’aprenentatge. La classificació de Tina Austin (16 de desembre de 2026) s’hi presenta en una graella de cinc columnes adaptada amb atribució. En pantalles estretes, les files es mostren en vertical amb les etiquetes dels camps. S’hi afegeixen explicacions dels marcs, una lectura crítica de les cinc qüestions que planteja a l’OCDE i exemples escolars propis. Les referències complementàries són independents de les 50 de l’OCDE.
 
 El sistema editorial compartit manté l’amplada de lectura i els marges dels títols, paràgrafs, notes i comparacions. La portada i la bibliografia disposen d’una amplada més gran per facilitar la consulta. Els recursos CSS i JavaScript tenen una versió a l’URL per evitar la càrrega de còpies antigues de la memòria cau.
 
