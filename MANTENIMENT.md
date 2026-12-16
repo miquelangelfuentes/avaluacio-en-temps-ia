@@ -29,6 +29,8 @@ Aquest document recull els criteris per actualitzar el web sense alterar la proc
 
 - Escriure amb minúscula inicial després dels dos punts quan introdueixen una explicació, un exemple o una enumeració dins de la mateixa frase. Mantenir les majúscules que corresponguin a noms propis, sigles, citacions literals i altres casos previstos per la normativa ortogràfica.
 
+- Evitar el punt volat (·) com a separador gràfic entre elements de text. Utilitzar parèntesis, comes o altres signes de puntuació adequats al context. Conservar-lo en la ela geminada (l·l) i en les citacions literals.
+
 ## Manteniment tècnic
 
 Les pàgines es poden consultar localment sense compilació. Per provar-les amb un servidor HTTP local:

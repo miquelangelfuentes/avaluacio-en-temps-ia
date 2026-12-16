@@ -81,7 +81,7 @@
       url=URL.createObjectURL(blob);
       button.href=url;
       button.removeAttribute('aria-disabled');
-      if(status) status.textContent='PNG · '+canvas.width+' × '+canvas.height+' píxels';
+      if(status) status.textContent='PNG ('+canvas.width.toLocaleString('ca-ES')+' × '+canvas.height.toLocaleString('ca-ES')+' píxels)';
     } catch(error) {
       if(status) status.textContent='No s’ha pogut preparar el PNG. Torneu a prémer l’enllaç.';
       console.error(error);
