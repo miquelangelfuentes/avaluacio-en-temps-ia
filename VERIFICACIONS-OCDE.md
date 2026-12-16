@@ -76,3 +76,7 @@ La referència 20 de The Guardian tenia un URL que no s'ha pogut recuperar. S'ha
 ## Pendents
 
 Revisar els casos S i P, contrastar les versions i la paginació indicades, i comprovar els enllaços amb un client HTTP o navegador quan sigui possible. La verificació de les fonts complementàries correspon al lot 4 i la resolució de les incidències residuals al lot 5. No s'ha fet una lectura íntegra dels 50 treballs ni una auditoria de les afirmacions de l'informe.
+
+## Actualització posterior
+
+Els reintents, les correccions d'URL i les incidències residuals es recullen a [INCIDENCIES-ENLLACOS.md](INCIDENCIES-ENLLACOS.md) (lot 5). Aquest registre conserva els resultats originals del lot.

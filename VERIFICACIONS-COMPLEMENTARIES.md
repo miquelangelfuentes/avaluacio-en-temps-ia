@@ -87,3 +87,7 @@ En les còpies de 2026 s'han contrastat els crèdits i els passatges sobre pràc
 - Els enllaços dels documents interns de manteniment no formen part de l'inventari de 97 URL de les onze pàgines públiques.
 
 Amb aquest registre, totes les 97 adreces originals del web tenen un resultat documentat als lots 3 i 4. Això no equival a 97 enllaços verificats com a operatius en temps real.
+
+## Actualització posterior
+
+Els reintents, les correccions d'URL i les incidències residuals es recullen a [INCIDENCIES-ENLLACOS.md](INCIDENCIES-ENLLACOS.md) (lot 5). Aquest registre conserva els resultats originals del lot.

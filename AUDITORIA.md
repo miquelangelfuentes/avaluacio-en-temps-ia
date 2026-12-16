@@ -44,11 +44,11 @@ Les comprovacions estructurals corresponen al codi font. No constitueixen una ce
 | 2. Aplicació terminològica | Executat | Equivalències, glosses i criteris aplicats a sis pàgines; integritat estructural comprovada. |
 | 3. Bibliografia OCDE | Executat amb limitacions | [VERIFICACIONS-OCDE.md](VERIFICACIONS-OCDE.md): 50 consultes directes; 15 pàgines recuperades, 31 alternatives, 1 suport secundari feble i 3 pendents de confirmació independent. |
 | 4. Fonts complementàries | Executat amb limitacions | [VERIFICACIONS-COMPLEMENTARIES.md](VERIFICACIONS-COMPLEMENTARIES.md): 47 URL inventariades, 30 adreces base i 17 fragments. |
-| 5. Incidències d'enllaços | Pendent | Reintents, alternatives i resolució de les incidències dels lots 3 i 4. |
+| 5. Incidències d'enllaços | Executat amb limitacions | [INCIDENCIES-ENLLACOS.md](INCIDENCIES-ENLLACOS.md): dues destinacions actualitzades i incidències residuals documentades. |
 | 6–9. Fidelitat a l'OCDE | Pendents | Contrast per seccions. |
 | 10–12. Navegador, accessibilitat i tancament | Pendents | Proves funcionals i correccions. |
 
-Progrés del pla: 4/12 lots executats (33,3 %); no és un percentatge de verificacions resoltes.
+Progrés del pla: 5/12 lots executats (41,7 %); no és un percentatge de verificacions resoltes.
 
 ### Lot 2. Aplicació terminològica
 
@@ -61,3 +61,7 @@ Punt de partida: `efa18c857a9411eb3dd437e55ab413ffe4c1e44b`. S'han intentat obri
 ### Lot 4. Fonts complementàries i altres enllaços
 
 Punt de partida: `d4a1a8719d7fe03f2ab2d7791119c1e458779f6d`. Les 47 adreces restants tenen un resultat individual: 14 bases recuperades, 15 bases identificades amb fonts alternatives, 1 base amb confirmació secundària i 17 fragments de PDF amb rang comprovat. Els dos documents de Sanmartí s'han recuperat per web i els dos documents de 2026 s'han contrastat amb les còpies aportades pel propietari; no s'ha acreditat l'accés HTTP als PDF de 2026. No s'han modificat les pàgines públiques. Vegeu [VERIFICACIONS-COMPLEMENTARIES.md](VERIFICACIONS-COMPLEMENTARIES.md). Els 97 URL tenen registre, no necessàriament verificació d'accés en temps real.
+
+### Lot 5. Incidències residuals d'enllaços
+
+Punt de partida: `65ccbeb22fc320d6a9c72483862e9ee895a73dbb`. S'actualitzen l'enllaç de la referència 4 (PDF QAA) i l'enllaç de l'informe original (fitxa oficial OCDE) en tres pàgines. Es documenten corroboracions bibliogràfiques i limitacions d'accés a [INCIDENCIES-ENLLACOS.md](INCIDENCIES-ENLLACOS.md). Es mantenen 97 destinacions úniques i 50 referències OCDE, sense modificar-ne el text ni la numeració. El contrast HTTP en navegador, els PDF de 2026 i les altres incidències no resoltes continuen pendents. La fase 2 s'ha executat amb limitacions; la següent tasca és el lot 6, fidelitat a l'original.
