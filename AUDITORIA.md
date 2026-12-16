@@ -49,9 +49,10 @@ Les comprovacions estructurals corresponen al codi font. No constitueixen una ce
 | 7. Reptes i límits del control | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): p. 2–5; 23 ajustos i contrast de les xifres del requadre 1. |
 | 8. Redisseny de l'avaluació | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): p. 5–8; 20 ajustos i contrast de les set consideracions. |
 | 9. Consideracions institucionals | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): p. 8–9, bibliografia i crèdits; 19 ajustos i revisió transversal. |
-| 10–12. Navegador, accessibilitat i tancament | Pendents | Proves funcionals i correccions. |
+| 10. Visualització en navegador | Executat amb limitacions | [VERIFICACIONS-VISUALS.md](VERIFICACIONS-VISUALS.md): 132/132 combinacions sense incidències en les comprovacions automatitzades. |
+| 11–12. Accessibilitat i tancament | Pendents | Proves d'interacció, contrast, accessibilitat i regressió. |
 
-Progrés del pla: 9/12 lots executats (75 %); no és un percentatge de verificacions resoltes.
+Progrés del pla: 10/12 lots executats (83,3 %); no és un percentatge de verificacions resoltes.
 
 ### Lot 2. Aplicació terminològica
 
@@ -84,3 +85,7 @@ Punt de partida: `7358a303e888b44259f5f79d14a712fdf956c525`. Contrast amb les p.
 ### Lot 9. Fidelitat institucional i revisió transversal
 
 Punt de partida: `28888b968e7ab05981674a6b3523a0af25277c24`. Contrast de les quatre consideracions institucionals, la metodologia i els crèdits amb el PDF original. S'han aplicat 19 ajustos textuals en vuit pàgines i s'ha comprovat la correspondència de les 50 descripcions bibliogràfiques i els 34 DOI amb el PDF. Es mantenen els 430 enllaços interns, les 97 destinacions externes i les 50 referències de l'OCDE. La fase 3 queda executada amb l'abast i les limitacions descrits a [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md). Els lots 10–12 de visualització i accessibilitat i les incidències d'accés extern continuen pendents.
+
+### Lot 10. Visualització en navegador
+
+Punt de partida: `bd196aace7e3a51d1cee33505bc3bcb57331955c`. L'accés directe a GitHub Pages i la descàrrega des de l'entorn local continuen bloquejats. S'ha executat Chromium amb Playwright 1.58.2 en Ubuntu 24.04 mitjançant una branca temporal de GitHub Actions que conserva els fitxers públics del HEAD inicial. Resultat: 132 combinacions (11 pàgines, 6 resolucions i 2 temes) sense incidències en els criteris automatitzats de visualització. S'han generat 44 captures de pantalla a dues resolucions i dos temes, però no s'ha pogut completar una inspecció humana de les imatges. No es modifica el web públic en absència d'una incidència demostrada. Vegeu [VERIFICACIONS-VISUALS.md](VERIFICACIONS-VISUALS.md). La branca audit/lot-10 conserva el codi de les proves i l'execució; no s'incorpora el workflow temporal a main. Les proves d'accessibilitat, interacció, altres navegadors i desplegament públic continuen pendents.
