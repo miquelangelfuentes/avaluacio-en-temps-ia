@@ -45,10 +45,11 @@ Les comprovacions estructurals corresponen al codi font. No constitueixen una ce
 | 3. Bibliografia OCDE | Executat amb limitacions | [VERIFICACIONS-OCDE.md](VERIFICACIONS-OCDE.md): 50 consultes directes; 15 pàgines recuperades, 31 alternatives, 1 suport secundari feble i 3 pendents de confirmació independent. |
 | 4. Fonts complementàries | Executat amb limitacions | [VERIFICACIONS-COMPLEMENTARIES.md](VERIFICACIONS-COMPLEMENTARIES.md): 47 URL inventariades, 30 adreces base i 17 fragments. |
 | 5. Incidències d'enllaços | Executat amb limitacions | [INCIDENCIES-ENLLACOS.md](INCIDENCIES-ENLLACOS.md): dues destinacions actualitzades i incidències residuals documentades. |
-| 6–9. Fidelitat a l'OCDE | Pendents | Contrast per seccions. |
+| 6. Missatges clau i fonaments | Executat | [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md): contrast amb el PDF original, p. 1–2; 14 ajustos. |
+| 7–9. Fidelitat a l'OCDE | Pendents | Reptes i control, redisseny, consideracions institucionals. |
 | 10–12. Navegador, accessibilitat i tancament | Pendents | Proves funcionals i correccions. |
 
-Progrés del pla: 5/12 lots executats (41,7 %); no és un percentatge de verificacions resoltes.
+Progrés del pla: 6/12 lots executats (50 %); no és un percentatge de verificacions resoltes.
 
 ### Lot 2. Aplicació terminològica
 
@@ -65,3 +66,7 @@ Punt de partida: `d4a1a8719d7fe03f2ab2d7791119c1e458779f6d`. Les 47 adreces rest
 ### Lot 5. Incidències residuals d'enllaços
 
 Punt de partida: `65ccbeb22fc320d6a9c72483862e9ee895a73dbb`. S'actualitzen l'enllaç de la referència 4 (PDF QAA) i l'enllaç de l'informe original (fitxa oficial OCDE) en tres pàgines. Es documenten corroboracions bibliogràfiques i limitacions d'accés a [INCIDENCIES-ENLLACOS.md](INCIDENCIES-ENLLACOS.md). Es mantenen 97 destinacions úniques i 50 referències OCDE, sense modificar-ne el text ni la numeració. El contrast HTTP en navegador, els PDF de 2026 i les altres incidències no resoltes continuen pendents. La fase 2 s'ha executat amb limitacions; la següent tasca és el lot 6, fidelitat a l'original.
+
+### Lot 6. Fidelitat dels missatges clau i els fonaments
+
+Punt de partida: `d4ee8de68f25d19e1c15feca3de66dedac553b34`. Contrast dels quatre missatges clau i la introducció amb les pàgines 1 i 2 del PDF original aportat. S'han aplicat 14 ajustos textuals, recuperant matisos de significat i el caràcter orientatiu de les recomanacions, i distingint el glossari complementari del text original. Vegeu [FIDELITAT-OCDE.md](FIDELITAT-OCDE.md). No s'han canviat enllaços ni identificadors. La revisió dels apartats següents i les proves visuals continuen pendents.
