@@ -1,6 +1,6 @@
 "use strict";
 const $=id=>document.getElementById(id);
-const theme=$("theme");function setTheme(dark,save=false){const value=dark?"dark":"light";document.documentElement.dataset.theme=value;theme.setAttribute("aria-pressed",String(dark));if(save)try{localStorage.setItem("avaluacio-theme",value)}catch(e){}}setTheme(document.documentElement.dataset.theme==="dark");theme.addEventListener("click",()=>setTheme(document.documentElement.dataset.theme!=="dark",true));
+const theme=$("theme");function setTheme(dark,save=false){const value=dark?"dark":"light";document.documentElement.dataset.theme=value;if(save)try{localStorage.setItem("avaluacio-theme",value)}catch(e){}}setTheme(document.documentElement.dataset.theme==="dark");theme.addEventListener("click",()=>setTheme(document.documentElement.dataset.theme!=="dark",true));
 const input=$("ref-filter"),entries=Array.from(document.querySelectorAll(".bibliography li")),norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function filter(){if(!input)return;let n=0;const q=norm(input.value.trim());entries.forEach(e=>{const show=!q||norm(e.textContent).includes(q);e.hidden=!show;if(show)n++});$("ref-status").textContent=n+(n===1?" referència":" referències");}
 if(input)input.addEventListener("input",filter);

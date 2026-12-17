@@ -30,7 +30,14 @@ svg{width:24px;height:24px;flex-shrink:0}
 .mark{display:grid;place-items:center;flex:none;width:36px;height:36px;background:var(--deep);color:#fff;border-radius:6px}
 .mark svg path:last-child{stroke:var(--mint)}
 .theme{font-size:var(--small);white-space:nowrap;flex-shrink:0}
-.theme[aria-pressed=true]{background:var(--soft);border-color:var(--primary)}
+.theme{display:inline-flex;align-items:center;justify-content:center;min-width:7.6rem}
+.theme-action{display:inline-flex;align-items:center;gap:.45rem}
+.theme-action svg{width:1.05rem;height:1.05rem;flex:none}
+.theme .theme-to-light{display:none}
+:root[data-theme=dark] .theme .theme-to-dark{display:none}
+:root[data-theme=dark] .theme .theme-to-light{display:inline-flex}
+:root[data-theme=dark] .theme{background:var(--soft);border-color:var(--primary)}
+@media(max-width:40rem){.theme{min-width:0}}
 .module-nav{display:flex;flex-wrap:nowrap;gap:.1rem;overflow-x:auto;white-space:nowrap;scrollbar-width:thin;padding-block:0 .25rem;scroll-padding-inline:var(--gutter)}
 .module-nav a{flex:0 0 auto;min-height:44px;display:inline-flex;align-items:center;padding:.3rem .65rem;font-size:var(--small);font-weight:650;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent}
 .module-nav a[aria-current=page]{color:var(--primary);border-bottom-color:var(--primary);background:var(--soft)}
