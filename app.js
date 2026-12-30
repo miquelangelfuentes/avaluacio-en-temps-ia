@@ -165,3 +165,36 @@ if(pageToc){
   root.querySelector('form').onsubmit = e => { e.preventDefault(); list.firstChild?.click(); };
 
 })();
+
+;(() => {
+  const bar = document.querySelector('header .bar');
+  const nav = document.querySelector('header nav');
+  if (!bar || !nav) return;
+  const guide = nav.classList.contains('module-nav');
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'nav-trigger';
+  nav.id ||= 'main-menu';
+  toggle.setAttribute('aria-controls', nav.id);
+  toggle.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>' + (guide ? 'Apartats' : 'Menú');
+  if (guide) bar.querySelector('.menu-actions').prepend(toggle);
+  else nav.before(toggle);
+  bar.classList.add('nav-ready');
+  const mobile = matchMedia(guide ? '(max-width:74rem)' : '(max-width:60rem)');
+  function expand(open) {
+    nav.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+  }
+  toggle.onclick = () => expand(nav.hidden);
+  nav.addEventListener('click', e => {
+    if (mobile.matches && e.target.closest('a,button')) {
+      if(e.target.closest('button')) toggle.focus();
+      expand(false);
+    }
+  });
+  document.addEventListener('keydown', e => {
+    if(e.key==='Escape' && mobile.matches && !nav.hidden) { expand(false); toggle.focus(); }
+  });
+  mobile.addEventListener('change', () => expand(!mobile.matches));
+  expand(!mobile.matches);
+})();
