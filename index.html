@@ -56,6 +56,8 @@ body #entries:has(>.entry),body .module-grid,body #entries .glossary{grid-templa
 .home-links a,.return-home,.info-return{font-weight:600;color:var(--primary);text-underline-offset:4px}
 .return-home,.info-return{display:inline-flex;align-items:center;gap:8px;margin-bottom:16px}
 .info-return{margin:24px 0 0}
+.return-home.return-bottom{display:flex;width:fit-content;margin:0 auto 16px;min-height:44px}
+.catalog-pages[hidden]+.return-bottom{margin-top:16px}
 .guide-tools{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:24px}
 .guide-tools label{flex:1 1 14rem;font-weight:600}
 .guide-tools :is(input,select){display:block;width:100%;margin-top:4px;color:var(--ink);background:var(--paper);font:inherit;font-weight:400;padding:10px;border:1px solid var(--control);border-radius:8px}
@@ -180,6 +182,9 @@ document.addEventListener('DOMContentLoaded', () => {
   back.href = location.pathname;
   back.className = 'return-home';
   back.textContent = 'Torna a les categories';
+  const bottomBack = back.cloneNode(true);
+  bottomBack.classList.add('return-bottom');
+  pages.after(bottomBack);
   const infoBack = back.cloneNode(true);
   infoBack.className = 'info-return';
   const intro = document.querySelector('main>.cover-layout,main>.hero');
