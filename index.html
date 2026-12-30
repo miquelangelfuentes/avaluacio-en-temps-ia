@@ -34,6 +34,37 @@ body #entries:has(>.entry),body .module-grid,body #entries .glossary{grid-templa
 }
 @media(max-width:21rem){.topic-list{grid-template-columns:1fr}}
 }
+</style><script>document.documentElement.classList.add('topic-home')</script>
+<style>
+@media screen {
+.topic-home:not(.show-info) main>.cover-layout,.topic-home:not(.show-info) main>.hero,
+.topic-home:not(.show-info) main>.reading,.topic-home:not(.show-info) main>.consultes-rapides,
+.topic-home:not(.show-results) :is(#views,.library,.module-grid,.catalog-pages,.guide-tools),
+.topic-home.show-results .topic-list,.topic-home.show-info main>#cataleg,
+.topic-home.show-info main>.section,.topic-home.show-results .home-links,
+.topic-home.show-info .home-links,.topic-home:not(.show-results):not(.show-info) .return-home,
+.topic-home:not(.show-info) .info-return{display:none!important}
+.topic-home .landing-title{font:800 clamp(1.9rem,4vw,3rem)/1.12 "Segoe UI",system-ui,sans-serif;letter-spacing:-.04em;margin:0 0 24px;color:var(--ink);text-wrap:balance}
+.topic-home #cataleg,.topic-home #contingut>.section{padding-block:clamp(24px,4vw,48px)}
+.topic-home .topic-list{gap:16px;margin:0}
+.topic-home .topic-list button{min-height:88px;font-size:1.12rem;padding:16px 20px;gap:16px}
+.topic-home .topic-list button svg{width:26px;height:26px}
+.topic-home .topic-list button:after{content:"";margin-left:auto;width:8px;height:8px;flex:none;border-top:2px solid var(--primary);border-right:2px solid var(--primary);transform:rotate(45deg)}
+.topic-home .topic-list button:hover{background:var(--soft);text-decoration:none}
+.home-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px}
+.home-links a,.return-home,.info-return{font-weight:600;color:var(--primary);text-underline-offset:4px}
+.return-home,.info-return{display:inline-flex;align-items:center;gap:8px;margin-bottom:16px}
+.info-return{margin:24px 0 0}
+.guide-tools{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:24px}
+.guide-tools label{flex:1 1 14rem;font-weight:600}
+.guide-tools :is(input,select){display:block;width:100%;margin-top:4px;color:var(--ink);background:var(--paper);font:inherit;font-weight:400;padding:10px;border:1px solid var(--control);border-radius:8px}
+.guide-tools output{flex-basis:100%;color:var(--muted)}
+@media(max-width:40rem){
+.topic-home .topic-list{gap:10px}
+.topic-home .topic-list button{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;font-size:1rem;padding:14px;gap:10px}
+.topic-home .topic-list button:after{display:none}
+}
+}
 </style></head>
 <body data-page="index.html"><a class="skip" href="#contingut">Aneu al contingut</a><header class="top"><div class="wrap bar"><a class="brand" href="index.html"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>Avaluar en temps d’IA</a><button id="theme" class="theme" type="button"><span class="theme-action theme-to-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6.5 6.5 0 0 0 8.268 8.268c.344-.215.825-.003.803.401"/></svg>Tema fosc</span><span class="theme-action theme-to-light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>Tema clar</span></button></div><nav class="wrap module-nav" aria-label="Apartats de la guia"><a href="index.html" aria-current="page">Inici</a><a href="missatges.html">Missatges clau</a><a href="fonaments.html">Fonaments</a><a href="reptes.html">Reptes</a><a href="control.html">Control</a><a href="redisseny.html">Redisseny</a><a href="centre.html">Centre</a><a href="connexions.html">Connexions</a><a href="practica.html">A la pràctica</a><a href="informe.html">Informe</a><a href="fonts.html">Fonts</a></nav></header><main id="contingut" tabindex="-1" class="reading"><section class="hero" id="inici"><div class="wrap"><div class="cover-layout"><div><h1>Avaluar en temps d’IA</h1><p class="source-title">Orientacions per a l’avaluació competencial en el context de la intel·ligència artificial.</p><p>Informe de l’OCDE (2026), documents del Departament d’Educació (2010, 2020 i 2026) i aportacions de Tina Austin i altres investigadors sobre el redisseny de l’avaluació.</p><div class="actions"><a class="primary" href="fonaments.html">Per què avaluem?</a><a class="text-link" href="https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html" target="_blank" rel="noopener noreferrer">Informe original de l’OCDE</a></div></div><figure class="cover-photo"><img src="https://images.unsplash.com/photo-1611079830811-865ff4428d17?w=960&amp;q=80" alt="Llibreta i bolígraf blanc damunt d’una taula" referrerpolicy="no-referrer" fetchpriority="high"><figcaption>Foto de <a href="https://unsplash.com/photos/white-notebook-with-pen-on-top-1ixT36dfuSQ">Diana Polekhina</a> · <a href="https://unsplash.com/license" lang="en">Unsplash</a></figcaption></figure></div><div class="home-scope"><strong>Àmbit de la guia</strong><p>L’informe de l’OCDE se centra en l’educació superior. Aquesta guia en relaciona les recomanacions amb les orientacions del Departament d’Educació per a l’educació escolar i hi afegeix exemples d’aula. Les aportacions complementàries es presenten per separat.</p></div></div></section><section class="section"><div class="wrap"><h2>Apartats de la guia</h2><div class="module-grid"><a class="module-card" href="missatges.html"><span class="module-index" aria-hidden="true">01</span><div><h3>Missatges clau</h3><p>Els missatges principals de l’OCDE</p></div><span class="module-arrow" aria-hidden="true">→</span></a><a class="module-card" href="fonaments.html"><span class="module-index" aria-hidden="true">02</span><div><h3>Per què avaluem?</h3><p>Finalitats de l’avaluació i autoregulació</p></div><span class="module-arrow" aria-hidden="true">→</span></a><a class="module-card" href="reptes.html"><span class="module-index" aria-hidden="true">03</span><div><h3>Què canvia amb la IA?</h3><p>Aprenentatge, autoria i evidències</p></div><span class="module-arrow" aria-hidden="true">→</span></a><a class="module-card" href="control.html"><span class="module-index" aria-hidden="true">04</span><div><h3>Límits del control</h3><p>Condicions d’avaluació i inclusió</p></div><span class="module-arrow" aria-hidden="true">→</span></a><a class="module-card" href="redisseny.html"><span class="module-index" aria-hidden="true">05</span><div><h3>Redissenyar l’avaluació</h3><p>Les set consideracions de l’OCDE per al professorat</p></div><span class="module-arrow" aria-hidden="true">→</span></a><a class="module-card" href="centre.html"><span class="module-index" aria-hidden="true">06</span><div><h3>Mirada de centre</h3><p>Les quatre consideracions de l’OCDE per a les institucions</p></div><span class="module-arrow" aria-hidden="true">→</span></a><a class="module-card" href="connexions.html"><span class="module-index" aria-hidden="true">07</span><div><h3>Connexions pedagògiques</h3><p>Lectura comparada i exemples</p></div><span class="module-arrow" aria-hidden="true">→</span></a><a class="module-card" href="practica.html"><span class="module-index" aria-hidden="true">08</span><div><h3>Del redisseny a la pràctica</h3><p>Set enfocaments d’Austin, lectura crítica i exemples d’aula</p></div><span class="module-arrow" aria-hidden="true">→</span></a><a class="module-card" href="informe.html"><span class="module-index" aria-hidden="true">09</span><div><h3>Sobre l’informe</h3><p>Autoria, metodologia i llicències</p></div><span class="module-arrow" aria-hidden="true">→</span></a><a class="module-card" href="fonts.html"><span class="module-index" aria-hidden="true">10</span><div><h3>Referències</h3><p>Les 50 referències de l’OCDE</p></div><span class="module-arrow" aria-hidden="true">→</span></a></div></div></section></main><footer class="foot"><div class="wrap"><p><strong>Avaluar en temps d’IA</strong>. Guia docent basada en l’informe de l’OCDE i fonts complementàries.</p><div class="links"><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer">Codi: GNU GPL v3</a><a href="https://creativecommons.org/licenses/by/4.0/deed.ca" target="_blank" rel="noopener noreferrer">Contingut: CC BY 4.0 (amb excepcions)</a><a href="https://lucide.dev/icons/clipboard-check" target="_blank" rel="noopener noreferrer">Icona Lucide (ISC)</a><a href="https://github.com/miquelangelfuentes/avaluacio-en-temps-ia" target="_blank" rel="noopener noreferrer">Codi obert</a><a href="informe.html#credits">Crèdits i atribucions</a><a href="index.html">Inici de la guia</a></div></div></footer><script src="app.js?v=aula-2"></script><script>
 document.addEventListener('DOMContentLoaded', () => {
@@ -88,9 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
     b.onclick = () => choose(value);
     topics.append(b);
   }
-  function mark(value){
-    for(const b of topics.children) b.setAttribute('aria-pressed',String(b.value===value));
-  }
+
   const tiles = [...box.querySelectorAll('.module-card')];
   const keys = ['msg','book','flag','shield','pen','school','link','list','file','library'];
   tiles.forEach((tile,j)=>tile.prepend(icon(keys[j])));
@@ -102,20 +131,86 @@ document.addEventListener('DOMContentLoaded', () => {
     ['Pràctica docent','list',tiles.slice(6,8)],
     ['Informe i fonts','library',tiles.slice(8)]
   ];
+  box.previousElementSibling.classList.add('sr-only');
+  box.previousElementSibling.hidden=true;
   box.before(topics);
   groups.forEach(([label,key],i)=>topic(label,key,String(i)));
-  let selected = '0';
-  function choose(value){
-    selected=value;
-    mark(value);
-    go(1);
+  const root = document.documentElement;
+  const title = document.createElement('h1');
+  title.className = 'landing-title';
+  const original = document.querySelector('main h1');
+  const links = document.createElement('div');
+  links.className = 'home-links';
+  links.innerHTML = '<a href="#presentacio">Presentació</a>';
+  const back = document.createElement('a');
+  back.href = location.pathname;
+  back.className = 'return-home';
+  back.textContent = 'Torna a les categories';
+  const infoBack = back.cloneNode(true);
+  infoBack.className = 'info-return';
+  const intro = document.querySelector('main>.cover-layout,main>.hero');
+  infoBack.classList.add('wrap');
+  intro.before(infoBack);
+  topics.before(back,title);
+  topics.after(links);
+  const titleText = original.textContent;
+  function show(mode) {
+    root.classList.toggle('show-info',mode==='info');
+    root.classList.toggle('show-results',mode==='results');
+    if(mode==='home') title.textContent=titleText;
+    if(mode==='info') {
+      const anchor=document.getElementById(location.hash.slice(1));
+      if(anchor) requestAnimationFrame(()=>anchor.scrollIntoView());
+      else scrollTo(0,0);
+    }
   }
+  function choose(value) {
+    const url = new URL(location.pathname,location.origin);
+    url.searchParams.set('bloc',value);
+    location.assign(url.href);
+  }
+  window.addEventListener('hashchange', route);
+  window.addEventListener('popstate', route);
+  const tools = document.createElement('div');
+  tools.className='guide-tools';
+  tools.innerHTML='<label>Bloc<select></select></label><label>Cerca als apartats<input type="search" placeholder="Escriu una paraula"></label><output aria-live="polite"></output>';
+  box.before(tools);
+  const filter=tools.querySelector('select');
+  const search=tools.querySelector('input');
+  groups.forEach(([label],j)=>filter.add(new Option(label,String(j))));
+  const clean=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'');
   function go(n){
-    const group = groups[selected][2];
-    const visible = group.slice((n-1)*8,n*8);
+    const words=clean(search.value.trim()).split(/\s+/);
+    const group=groups[filter.value][2].filter(tile=>words.every(w=>clean(tile.textContent).includes(w)));
+    const visible=group.slice((n-1)*8,n*8);
     tiles.forEach(t=>t.hidden=!visible.includes(t));
+    tools.querySelector('output').textContent=group.length ? group.length+(group.length===1?' apartat':' apartats') : 'Cap apartat. Proveu una altra paraula o canvieu de bloc.';
+    title.textContent=groups[filter.value][0];
     draw(n,Math.ceil(group.length/8));
   }
-  choose('0');
+  search.oninput=()=>go(1);
+  filter.onchange=()=>{
+    const url=new URL(location.href);
+    url.hash='';
+    url.searchParams.set('bloc',filter.value);
+    history.pushState(null,'',url);
+    go(1);
+  };
+  function route(){
+    const hash=location.hash;
+    const dest=document.getElementById(hash.slice(1));
+    if(hash==='#presentacio'||dest?.closest('.hero'))return show('info');
+    const chosen=new URLSearchParams(location.search).get('bloc');
+    const tile=dest?.closest('.module-card');
+    if(tile||groups[Number(chosen)] && chosen!==null){
+      show('results');
+      filter.value=tile?'0':String(Number(chosen));
+      search.value='';
+      go(tile?Math.floor(tiles.indexOf(tile)/8)+1:1);
+      if(tile)requestAnimationFrame(()=>tile.scrollIntoView({block:'center'}));
+    }else show('home');
+  }
+  route();
+
 });
 </script></body></html>
