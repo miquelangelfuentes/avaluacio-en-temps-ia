@@ -57,10 +57,13 @@ if(pageToc){
   const trigger = document.createElement('button');
   trigger.type = 'button';
   trigger.setAttribute('aria-haspopup','dialog');
-  trigger.style.cssText = 'display:inline-flex;flex:none;align-items:center;align-self:center;gap:.35rem;font:inherit;color:var(--forest,currentColor);border:none;background:none;cursor:pointer;padding:.2rem 0;min-height:32px';
+  trigger.className = 'search-toggle';
   // Lucide Search — https://lucide.dev/icons/search
   trigger.innerHTML = '<svg class="lucide lucide-search" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>Cercar';
-  trigger.style.cssText += ';font-size:var(--small);font-weight:650;color:var(--muted);padding:0 .65rem;min-height:44px'; menu.prepend(trigger);
+  const actions = document.createElement('div');
+  actions.className = 'menu-actions';
+  theme.before(actions);
+  actions.append(trigger,theme);
   const root = host.attachShadow({mode:'open'});
   root.innerHTML = `<style>
     @media print { :host {display:none!important} }
